@@ -115,7 +115,7 @@ const stories: AchievementStory[] = [
     title: "5th in Charcoal Art at Inter IIT Cult Meet 8.0",
     club: "Vincetroke",
     date: "December 2025",
-    image: "/ClubPages/Vincetroke /Vincetroke_1.jpg",
+    image: "/ClubPages/Vincetroke/Vincetroke_1.jpg",
   },
   {
     title: "5th in Design Marathon & 3D Animation — 8th Digital Arts Cup",
@@ -127,7 +127,7 @@ const stories: AchievementStory[] = [
     title: "8th in Culinary Arts Cup & Cook Off at Inter IIT Cult Meet 8.0",
     club: "Epicurean",
     date: "December 2025",
-    image: "/ClubPages/Epicurean /Epicurean_1.jpg",
+    image: "/ClubPages/Epicurean/Epicurean_1.jpg",
   },
   {
     title: "3rd in Cosplay at Antaragni'25",

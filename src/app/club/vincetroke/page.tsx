@@ -231,11 +231,11 @@ export default function VincetrokePage() {
           <div className="mb-16">
             <ImageGrid
               images={[
-  "/ClubPages/Vincetroke /Vincetroke_5.jpg",
-  "/ClubPages/Vincetroke /Vincetroke_6.jpg",
-  "/ClubPages/Vincetroke /Vincetroke_7.jpg",
-  "/ClubPages/Vincetroke /Vincetroke_8.jpg",
-  "/ClubPages/Vincetroke /Vincetroke_9.jpg"
+  "/ClubPages/Vincetroke/Vincetroke_5.jpg",
+  "/ClubPages/Vincetroke/Vincetroke_6.jpg",
+  "/ClubPages/Vincetroke/Vincetroke_7.jpg",
+  "/ClubPages/Vincetroke/Vincetroke_8.jpg",
+  "/ClubPages/Vincetroke/Vincetroke_9.jpg"
 ]}
               className="max-w-4xl mx-auto"
             />

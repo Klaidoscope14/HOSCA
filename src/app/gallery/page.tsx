@@ -26,13 +26,13 @@ const featuredMoments: GalleryItem[] = [
 
 const clubHighlights: GalleryItem[] = [
   { title: "Yavanika", images: ["/ClubPages/Yavanika/Yavanika_1.jpg","/ClubPages/Yavanika/Yavanika_2.jpg","/ClubPages/Yavanika/Yavanika_3.jpg","/ClubPages/Yavanika/Yavanika_4.jpg"], href: "/club/yavanika" },
-  { title: "Exousia", images: ["/ClubPages/Exousia /Exousia_5.jpg","/ClubPages/Exousia /Exousia_6.jpg","/ClubPages/Exousia /Exousia_7.jpg","/ClubPages/Exousia /Exousia_8.jpg"], href: "/club/exousia" },
+  { title: "Exousia", images: ["/ClubPages/Exousia/Exousia_5.jpg","/ClubPages/Exousia/Exousia_6.jpg","/ClubPages/Exousia/Exousia_7.jpg","/ClubPages/Exousia/Exousia_8.jpg"], href: "/club/exousia" },
   { title: "Aria", images: ["/ClubPages/Aria/Aria_1.jpg","/ClubPages/Aria/Aria_2.jpg","/ClubPages/Aria/Aria_3.jpg","/ClubPages/Aria/Aria_4.jpg"], href: "/club/aria" },
   { title: "Pixxel", images: ["/ClubPages/Pixxel/Pixxel_1.jpg","/ClubPages/Pixxel/Pixxel_2.jpg","/ClubPages/Pixxel/Pixxel_3.jpg","/ClubPages/Pixxel/Pixxel_4.jpg"], href: "/club/pixxel" },
   { title: "HOOT", images: ["/ClubPages/Hoot/Hoot_1.jpeg","/ClubPages/Hoot/Hoot_2.jpeg","/ClubPages/Hoot/Hoot_3.jpeg","/ClubPages/Hoot/Hoot_4.jpeg"], href: "/club/hoot" },
   { title: "Quiz Club", images: ["/ClubPages/QC/QC_2.jpg","/ClubPages/QC/QC_3.jpg","/ClubPages/QC/QC_4.jpg","/ClubPages/QC/QC_5.jpg"], href: "/club/quiz" },
-  { title: "Epicurean", images: ["/ClubPages/Epicurean /Epicurean_1.jpg","/ClubPages/Epicurean /Epicurean_3.jpg","/ClubPages/Epicurean /Epicurean_1.jpg","/ClubPages/Epicurean /Epicurean_3.jpg"], href: "/club/epicurean" },
-  { title: "Vincetroke", images: ["/ClubPages/Vincetroke /Vincetroke_1.jpg","/ClubPages/Vincetroke /Vincetroke_2.jpg","/ClubPages/Vincetroke /Vincetroke_3.jpg","/ClubPages/Vincetroke /Vincetroke_4.jpg"], href: "/club/vincetroke" },
+  { title: "Epicurean", images: ["/ClubPages/Epicurean/Epicurean_1.jpg","/ClubPages/Epicurean/Epicurean_3.jpg","/ClubPages/Epicurean/Epicurean_1.jpg","/ClubPages/Epicurean/Epicurean_3.jpg"], href: "/club/epicurean" },
+  { title: "Vincetroke", images: ["/ClubPages/Vincetroke/Vincetroke_1.jpg","/ClubPages/Vincetroke/Vincetroke_2.jpg","/ClubPages/Vincetroke/Vincetroke_3.jpg","/ClubPages/Vincetroke/Vincetroke_4.jpg"], href: "/club/vincetroke" },
   { title: "Ikkatt", images: ["/ClubPages/Ikkatt/Ikkatt_1.jpg","/ClubPages/Ikkatt/Ikkatt_2.jpg","/ClubPages/Ikkatt/Ikkatt_3.jpg","/ClubPages/Ikkatt/Ikkatt_4.jpg"], href: "/club/ikkatt" },
 ];
 

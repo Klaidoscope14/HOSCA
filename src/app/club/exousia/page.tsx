@@ -227,7 +227,7 @@ export default function ExousiaPage() {
 
           <div className="mb-16">
           <ImageGrid images={[
-  "/ClubPages/Exousia /Exousia_9.jpeg"
+  "/ClubPages/Exousia/Exousia_9.jpeg"
 ]} className="max-w-4xl mx-auto"/>
           </div>
         </div>

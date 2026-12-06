@@ -38,7 +38,7 @@ const clubs: ClubCard[] = [
     "glow": "rgba(250, 204, 21, 0.42)",
     "facebook": "https://www.facebook.com/DanceClubIITPatna/",
     "instagram": "https://www.instagram.com/exousia_iitp/",
-    "images": ["/ClubPages/Exousia /Exousia_5.jpg","/ClubPages/Exousia /Exousia_6.jpg","/ClubPages/Exousia /Exousia_7.jpg","/ClubPages/Exousia /Exousia_8.jpg"]
+    "images": ["/ClubPages/Exousia/Exousia_5.jpg","/ClubPages/Exousia/Exousia_6.jpg","/ClubPages/Exousia/Exousia_7.jpg","/ClubPages/Exousia/Exousia_8.jpg"]
   },
   {
     "name": "Aria",
@@ -105,7 +105,7 @@ const clubs: ClubCard[] = [
     "description": "Culinary creativity, flavor, and hands-on food culture.",
     "glow": "rgba(234, 179, 8, 0.42)",
     "instagram": "https://www.instagram.com/culinary_club_iitpatna/",
-    "images": ["/ClubPages/Epicurean /Epicurean_1.jpg","/ClubPages/Epicurean /Epicurean_3.jpg","/ClubPages/Epicurean /Epicurean_1.jpg","/ClubPages/Epicurean /Epicurean_3.jpg"]
+    "images": ["/ClubPages/Epicurean/Epicurean_1.jpg","/ClubPages/Epicurean/Epicurean_3.jpg","/ClubPages/Epicurean/Epicurean_1.jpg","/ClubPages/Epicurean/Epicurean_3.jpg"]
   },
   {
     "name": "HexaChrome",
@@ -124,7 +124,7 @@ const clubs: ClubCard[] = [
     "glow": "rgba(236, 72, 153, 0.42)",
     "facebook": "https://www.facebook.com/vincetroke.iitp/community/",
     "instagram": "https://www.instagram.com/vincetroke.iitp/",
-    "images": ["/ClubPages/Vincetroke /Vincetroke_1.jpg","/ClubPages/Vincetroke /Vincetroke_2.jpg","/ClubPages/Vincetroke /Vincetroke_3.jpg","/ClubPages/Vincetroke /Vincetroke_4.jpg"]
+    "images": ["/ClubPages/Vincetroke/Vincetroke_1.jpg","/ClubPages/Vincetroke/Vincetroke_2.jpg","/ClubPages/Vincetroke/Vincetroke_3.jpg","/ClubPages/Vincetroke/Vincetroke_4.jpg"]
   },
   {
     "name": "Anime Club",

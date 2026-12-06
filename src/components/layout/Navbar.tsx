@@ -31,7 +31,7 @@ const Navbar = () => {
       <nav className="sticky top-0 z-50 w-full border-b border-white/10 bg-[#030508]/85 backdrop-blur-md">
         <div className="mx-auto flex max-w-screen-xl items-center justify-between gap-4 px-4 py-3">
           <Link href="/" className="flex items-center gap-3">
-            <Image src="/home/hosca.png" width={44} height={44} alt="HOSCA logo" className="h-10 w-10 rounded-full object-contain sm:h-11 sm:w-11" />
+            <Image src="/home/hosca.png" width={44} height={44} priority alt="HOSCA IIT Patna logo" className="h-10 w-10 rounded-full object-contain sm:h-11 sm:w-11" />
             <span className="text-xl font-semibold text-white sm:text-2xl">HOSCA</span>
           </Link>
 

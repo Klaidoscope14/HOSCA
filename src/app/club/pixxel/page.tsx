@@ -27,93 +27,82 @@ const data: ClubData = {
     "Behind the shutter"
   ],
   "images": [
-    "/ClubPages/Pixxel/1000062866.jpg",
-    "/ClubPages/Pixxel/1000062867.jpg",
-    "/ClubPages/Pixxel/1000125976.jpg",
-    "/ClubPages/Pixxel/1000126585.jpg",
-    "/ClubPages/Pixxel/1000145976.jpg",
-    "/ClubPages/Pixxel/IMG_0228.JPG",
-    "/ClubPages/Pixxel/IMG_20241213_154530.jpg",
-    "/ClubPages/Pixxel/IMG_20250129_164756.jpg",
-    "/ClubPages/Pixxel/IMG_20250327_023518.jpg",
-    "/ClubPages/Pixxel/IMG-20240907-WA0008.jpg",
-    "/ClubPages/Pixxel/IMG-20241213-WA0008.jpg",
-    "/ClubPages/Pixxel/IMG-20241213-WA0015.jpg",
-    "/ClubPages/Pixxel/IMG_0238.JPG",
-    "/ClubPages/Pixxel/SAVE_20250327_023318.jpg"
+    "/ClubPages/Pixxel/Pixxel_1.jpg",
+    "/ClubPages/Pixxel/Pixxel_2.jpg",
+    "/ClubPages/Pixxel/Pixxel_3.jpg",
+    "/ClubPages/Pixxel/Pixxel_4.jpg",
+    "/ClubPages/Pixxel/Pixxel_5.jpg",
+    "/ClubPages/Pixxel/Pixxel_6.jpg",
+    "/ClubPages/Pixxel/Pixxel_7.jpg"
   ],
   "members": [
     {
       "id": 1,
-      "name": "Kondaveti Koushik",
+      "name": "Yashwanth Varma",
       "position": "Coordinator",
-      "email": "koushik_2301me25@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/kondaveti-koushik-83631a285/",
-      "imageUrl": "/Coordinators/Pixxel/koushik.jpg"
+      "imageUrl": "/Coordinators/Pixxel/Yashwanth_Varma.jpg",
+      "email": "kalidindi_2401mc50@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/k-yashwanth-varma-50a54a320/"
     },
     {
       "id": 2,
-      "name": "Shreyash M",
+      "name": "Hemanth Goud",
       "position": "Coordinator",
-      "email": "shreyash_2301mm16@iitp.ac.in",
-      "linkedinUrl": "#",
-      "imageUrl": "/Coordinators/Pixxel/Shreyash.jpg"
+      "imageUrl": "/Coordinators/Pixxel/Hemanth_Goud.jpg"
     },
     {
       "id": 3,
-      "name": "Lochan Bhaskaruni",
+      "name": "Kalpit Chaudhary",
       "position": "Coordinator",
-      "email": "lochan_2301me28@iitp.ac.in",
-      "linkedinUrl": "http://www.linkedin.com/in/lochan-bhaskaruni-10176b283",
-      "imageUrl": "/Coordinators/Pixxel/Lochan.jpg"
+      "email": "kalpit_2401ce48@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/kalpit-chaudhary-946b10271/"
     },
     {
       "id": 4,
-      "name": "Charan Ravipati",
+      "name": "Sanket Jadhav",
       "position": "Sub-Coordinator",
-      "email": "pixxel_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/charan-ravipati-421982332?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Pixxel/Charan.png"
+      "imageUrl": "/SubCords/Pixxel/Sanket_Jadhav.jpg",
+      "email": "sanket_2501cb53@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/sanket-jadhav-5221b137b"
     },
     {
       "id": 5,
-      "name": "Kalpit Chaudhary",
+      "name": "Aditi Shivdas",
       "position": "Sub-Coordinator",
-      "email": "pixxel_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/kalpit-chaudhary-946b10271?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Pixxel/KalpitChaudhary.jpg"
+      "imageUrl": "/SubCords/Pixxel/Aditi_Shivdas.png",
+      "email": "shivdas_2502cm01@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/aditi-shivdas-839677394"
     },
     {
       "id": 6,
-      "name": "K Yashwanth Varma",
+      "name": "Veesam Srivastav",
       "position": "Sub-Coordinator",
-      "email": "pixxel_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/k-yashwanth-varma-50a54a320?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Pixxel/KYashwanthVarma.jpg"
+      "imageUrl": "/SubCords/Pixxel/Veesam_Srivastav.jpg",
+      "email": "veesam_2503ce03@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/srivastav-veesam-572b64369?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 7,
-      "name": "Cheella Keerthana",
+      "name": "Shivam Gupta",
       "position": "Sub-Coordinator",
-      "email": "pixxel_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/keerthana-cheella-27a114333?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Pixxel/CheellaKeerthana.jpg"
+      "imageUrl": "/SubCords/Pixxel/Shivam_Gupta.jpg",
+      "email": "shivam_2503ce06@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/shivam-gupta-a03a7a3a7?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 8,
-      "name": "Priyanshu Sharma",
+      "name": "Risita Bharti",
       "position": "Sub-Coordinator",
-      "email": "pixxel_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/priyanshu-sharma-999740348?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Pixxel/PriyanshuSharma.jpg"
+      "imageUrl": "/SubCords/Pixxel/Risita_Bharti.jpg",
+      "email": "risita_2501ec43@iitp.ac.in"
     },
     {
       "id": 9,
-      "name": "Vuyyala Sai Hemanth Goud",
+      "name": "J Sathwik Kumar",
       "position": "Sub-Coordinator",
-      "email": "pixxel_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/sai-hemanth-vuyyala-579b4536a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
-      "imageUrl": "/SubCords/Pixxel/Vuyyala.JPG"
+      "imageUrl": "/SubCords/Pixxel/J_Sathwik_kumar.jpg",
+      "email": "jangiti_2501cs31@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/jangiti-sathwik-b337753b9?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     }
   ],
   "socials": [

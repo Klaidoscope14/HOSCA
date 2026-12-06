@@ -1,6 +1,5 @@
 "use client";
 
-import type { ReactNode } from "react";
 import Image from "next/image";
 import { FaEnvelope, FaLinkedin } from "react-icons/fa";
 import { StarrySkyBackdrop } from "@/components/StarrySkyBackdrop";
@@ -17,38 +16,34 @@ interface CommitteeMember {
 const committeeMembers: CommitteeMember[] = [
   {
     id: 1,
-    name: "Dr. Ayash Kanto Mukherjee",
+    name: "Dr. Chandra Shekhar Prajapati",
     position: "PIC Cultural",
+    imageUrl: "/HoscaaCore/CSP.jpeg",
     email: "pic_cultural@iitp.ac.in",
-    imageUrl: "/HoscaaCore/Ayash.jpg",
-    linkedinUrl: "akm@iitp.ac.in",
   },
   {
     id: 2,
-    name: "Kashika Aggarwal",
+    name: "Viraj Kulkarni",
     position: "General Secretary Cultural",
-    email: "kashika_2201cs35@iitp.ac.in",
-    imageUrl: "/HoscaaCore/kashika.jpg",
-    linkedinUrl:
-      "https://www.linkedin.com/in/kashika-aggarwal-15b0bb259/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    imageUrl: "/HoscaaCore/Viraj.jpeg",
+    email: "gensec_cult@iitp.ac.in",
+    linkedinUrl: "https://www.linkedin.com/in/viraj-kulkarni-097869312/",
   },
   {
     id: 3,
-    name: "Nikhil Pandey",
+    name: "Ashwin Chowdary",
     position: "Junior Year Secretary",
-    email: "nikhil_2301cb30@iitp.ac.in",
-    imageUrl: "/HoscaaCore/Nikhil.jpeg",
-    linkedinUrl:
-      "https://www.linkedin.com/in/nikhil-pandey-319b05368?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    imageUrl: "/HoscaaCore/Ashwin_Chowdary.jpg",
+    email: "singu_2401mm09@iitp.ac.in",
+    linkedinUrl: "https://www.linkedin.com/in/ashwin-chowdary-b5306034a/",
   },
   {
     id: 4,
-    name: "Singu Ashwin Manikanta Chowdary",
+    name: "Shivansh Srivashtava",
     position: "Sophomore Year Secretary",
-    email: "singu_2401mm09@iitp.ac.in",
-    imageUrl: "/HoscaaCore/ashwin.jpg",
-    linkedinUrl:
-      "https://www.linkedin.com/in/ashwin-chowdary-b5306034a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    imageUrl: "/HoscaaCore/Shivansh.jpeg",
+    email: "shivansh_2501ce20@iitp.ac.in",
+    linkedinUrl: "https://www.linkedin.com/in/shivansh-srivastava-893a93368/",
   },
 ];
 
@@ -105,22 +100,26 @@ export default function GymkhanaCommitteePage() {
                 </p>
               </div>
 
-              <div className="mt-5 flex justify-center gap-3 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+              <div className="mt-5 flex justify-center gap-4">
                 {member.email && (
-                  <ProfileAction
+                  <a
                     href={`mailto:${member.email}`}
-                    label={`Email ${member.name}`}
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-300 transition-all duration-300 hover:-translate-y-0.5 hover:border-sky-300/35 hover:bg-sky-400/15 hover:text-white"
+                    aria-label={`Email ${member.name}`}
                   >
                     <FaEnvelope className="h-4 w-4" />
-                  </ProfileAction>
+                  </a>
                 )}
                 {member.linkedinUrl && (
-                  <ProfileAction
+                  <a
                     href={member.linkedinUrl}
-                    label={`LinkedIn ${member.name}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/5 text-slate-300 transition-all duration-300 hover:-translate-y-0.5 hover:border-sky-300/35 hover:bg-sky-400/15 hover:text-white"
+                    aria-label={`LinkedIn ${member.name}`}
                   >
                     <FaLinkedin className="h-4 w-4" />
-                  </ProfileAction>
+                  </a>
                 )}
               </div>
             </article>
@@ -131,32 +130,3 @@ export default function GymkhanaCommitteePage() {
   );
 }
 
-function ProfileAction({
-  href,
-  label,
-  children,
-}: {
-  href: string;
-  label: string;
-  children: ReactNode;
-}) {
-  const normalizedHref =
-    href.startsWith("mailto:") || href.startsWith("http")
-      ? href
-      : href.includes("@")
-        ? `mailto:${href}`
-        : href;
-  const isEmail = normalizedHref.startsWith("mailto:");
-
-  return (
-    <a
-      href={normalizedHref}
-      target={isEmail ? undefined : "_blank"}
-      rel={isEmail ? undefined : "noopener noreferrer"}
-      aria-label={label}
-      className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-black/25 text-slate-300 transition-all duration-300 hover:-translate-y-0.5 hover:border-sky-300/35 hover:bg-sky-400/15 hover:text-white"
-    >
-      {children}
-    </a>
-  );
-}

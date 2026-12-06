@@ -27,63 +27,52 @@ const data: ClubData = {
     "Open Mic"
   ],
   "images": [
-    "/ClubPages/STD/IMG_20250614_162431.jpg",
-    "/ClubPages/STD/IMG_20250614_163131.jpg",
-    "/ClubPages/STD/IMG-20240810-WA0024.jpg",
-    "/ClubPages/STD/IMG-20250614-WA0006.jpg",
-    "/ClubPages/STD/IMG-20250614-WA0011.jpg",
-    "/ClubPages/STD/IMG-20250614-WA0014.jpg",
-    "/ClubLogo/std.png",
-    "/ClubLogo/std.png"
+    "/ClubPages/STD/STD_2.jpg",
+    "/ClubPages/STD/STD_3.jpg",
+    "/ClubPages/STD/STD_4.jpg",
+    "/ClubPages/STD/STD_5.jpg",
+    "/ClubPages/STD/STD_6.jpg",
+    "/ClubPages/STD/STD_7.jpg",
+    "/ClubPages/STD/STD_8.jpg",
+    "/ClubPages/STD/STD_9.jpg",
+    "/ClubPages/STD/STD_10.jpg"
   ],
   "members": [
     {
       "id": 1,
-      "name": "Abhitesh Shukla",
+      "name": "Pratyush Chandra",
       "position": "Coordinator",
-      "email": "abhitesh_2301ee52@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/abhitesh-shukla-bb8053294/",
-      "imageUrl": "/Coordinators/STD/Abhitesh.jpg"
+      "imageUrl": "/Coordinators/Standup_Den/Pratyush_Chandra.jpg",
+      "email": "pratyush_2401cs31@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/pratyush-chandra-"
     },
     {
       "id": 2,
-      "name": "Archita Shuchi",
+      "name": "Shiva Gupta",
       "position": "Coordinator",
-      "email": "archita_2301ce06@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/archita-shuchi-a88143326/",
-      "imageUrl": "/Coordinators/STD/Archita.jpeg"
+      "email": "shiva_2401mc42@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/shiva-gupta-iit-patna/"
     },
     {
       "id": 3,
-      "name": "Shiva Gupta",
+      "name": "Onik Chouhan",
       "position": "Sub-Coordinator",
-      "email": "amit.mech@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/shiva-gupta-iit-patna/",
-      "imageUrl": "/SubCords/STD/Shiva.jpeg"
+      "imageUrl": "/SubCords/Standup_Den/Onik_chouhan.jpg",
+      "email": "onik_2503mc05@iitp.ac.in"
     },
     {
       "id": 4,
-      "name": "Pratyush Chandra",
+      "name": "Ashutosh Kumar",
       "position": "Sub-Coordinator",
-      "email": "sneha.ee@iitp.ac.in",
-      "linkedinUrl": "https://in.linkedin.com/in/pratyush-chandra-",
-      "imageUrl": "/SubCords/STD/Pratyush.jpg"
+      "imageUrl": "/SubCords/Standup_Den/Ashutosh_Kumar.jpg",
+      "email": "ashutosh_2501ee01@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/ashutosh-kumar1010/"
     },
     {
       "id": 5,
-      "name": "Vaibhav Shrivastava",
+      "name": "Shaurya Bhardwaj",
       "position": "Sub-Coordinator",
-      "email": "arjun.chem@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/vaibhav-srivastava-13737a321/",
-      "imageUrl": "/SubCords/STD/Vaibhav.jpg"
-    },
-    {
-      "id": 6,
-      "name": "Monika Poonia",
-      "position": "Sub-Coordinator",
-      "email": "kavya.bt@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/monika-poonia-b52025324",
-      "imageUrl": "/SubCords/STD/monika.jpg"
+      "imageUrl": "/SubCords/Standup_Den/Ashutosh_Kumar.jpg"
     }
   ],
   "socials": [

@@ -4,7 +4,7 @@ import { clubThemes } from "../clubThemes";
 const data: ClubData = {
   "name": "Epicurean",
   "kicker": "The Culinary Club",
-  "tagline": "The art of articulation and this is where team bonding is celebrated.",
+  "tagline": "The art of flavor and the joy of togetherness — where team bonding is celebrated.",
   "logo": "/ClubLogo/epicurean.png",
   "aboutTitle": "Stirred With Passion",
   "about": [
@@ -27,79 +27,72 @@ const data: ClubData = {
     "Cooking and Beverage Workshops"
   ],
   "images": [
-    "/ClubPages/Epicurean/IMG-20250126-WA0040.jpg",
-    "/ClubPages/Epicurean/IMG-20250126-WA0042.jpg",
-    "/ClubPages/Epicurean/IMG-20250126-WA0045.jpg",
-    "/ClubPages/Epicurean/IMG-20250126-WA0046.jpg",
-    "/ClubPages/Epicurean/IMG-20250126-WA0047.jpg",
-    "/ClubPages/Epicurean/IMG-20250126-WA0049.jpg",
-    "/ClubPages/Epicurean/IMG-20250126-WA0050.jpg",
-    "/ClubPages/Epicurean/IMG-20250126-WA0051.jpg"
+    "/ClubPages/Epicurean/Epicurean_1.jpg",
+    "/ClubPages/Epicurean/Epicurean_3.jpg"
   ],
   "members": [
     {
       "id": 1,
-      "name": "Ananya Maldyar",
+      "name": "Devesh Yadav",
       "position": "Coordinator",
-      "email": "ananya_2301ee06@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/ananya-maldyar-132505298/",
-      "imageUrl": "/Coordinators/Epicurean/ananya.jpg"
+      "imageUrl": "/Coordinators/Epicurean/Devesh_Yadav.jpg",
+      "email": "devesh_2401ec08@iitp.ac.in"
     },
     {
       "id": 2,
-      "name": "Shibanshu Soubhagya Das",
+      "name": "Shashank Mishra",
       "position": "Coordinator",
-      "email": "shibanshu_2302gt08@iitp.ac.in",
-      "linkedinUrl": "https://in.linkedin.com/in/shibanshu-soubhagya-das-46a5342b5",
-      "imageUrl": "/Coordinators/Epicurean/Shibhanshu.png"
+      "imageUrl": "/Coordinators/Epicurean/Shashank_mishra.png",
+      "email": "shashank_2401ec36@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/shashank-mishra-72b495326?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 3,
-      "name": "Aditi Lohiya",
+      "name": "Aditi Yadav",
       "position": "Sub-Coordinator",
-      "email": "culinary_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/aditi-lohiya-395532321?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Epicurean/AditiLohiya.jpg"
+      "imageUrl": "/SubCords/Epicurean/Aditi_Yadav.jpg",
+      "email": "aditi_2501mc30@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/aditi-yadav-ba8097381?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 4,
-      "name": "Avi Bharti",
+      "name": "Varnika Srivastava",
       "position": "Sub-Coordinator",
-      "email": "culinary_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/avi-bharti-029b1833b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
-      "imageUrl": "/SubCords/Epicurean/Avi.JPG"
+      "imageUrl": "/SubCords/Epicurean/Varnika_Srivastava.jpg",
+      "email": "varnika_2501ce13@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/varnika-srivastava-055280372?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
     },
     {
       "id": 5,
-      "name": "Shailja Brijendra Mathuria",
+      "name": "Aryan Dev",
       "position": "Sub-Coordinator",
-      "email": "culinary_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/shailja-mathuria-739834312?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/CndSubcords/Shailja.jpeg"
+      "imageUrl": "/SubCords/Epicurean/Aryan_Dev.jpg",
+      "email": "aryan_2501cb26@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/aryan-dev-3a7617273?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 6,
-      "name": "Krittika Das",
+      "name": "Yash Jhamb",
       "position": "Sub-Coordinator",
-      "email": "culinary_club@iitp.ac.in",
-      "linkedinUrl": "https://in.linkedin.com/in/krittika-das-4704b2327",
-      "imageUrl": "/SubCords/Epicurean/Kritika.jpg"
+      "imageUrl": "/SubCords/Epicurean/Yash_Jhamb.jpg",
+      "email": "2501es06@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/yash-jhamb-b01146380?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 7,
-      "name": "Kumari Shikha",
+      "name": "Yashvardhan Shaktawat",
       "position": "Sub-Coordinator",
-      "email": "culinary_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/kumari-shikha-a1506a327?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Epicurean/KumariShikha.jpg"
+      "imageUrl": "/SubCords/Epicurean/Yashvardhan_Shaktawat.jpg",
+      "email": "yashvardhan_2501es12@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/yashvardhan-shaktawat?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
     },
     {
       "id": 8,
-      "name": "Shashank Mishra",
+      "name": "Emin Philip Saji",
       "position": "Sub-Coordinator",
-      "email": "culinary_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/shashank-mishra-72b495326?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Epicurean/Shashank.jpg"
+      "imageUrl": "/SubCords/Epicurean/Emin_Philip_Saji.jpg",
+      "email": "emin_2501cb04@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/emin-philip-saji-ab420a30b"
     }
   ],
   "socials": [

@@ -18,24 +18,24 @@ const fadeUp = {
 const featured = [
   {
     title: `${overallStanding.meet}: Overall ${overallStanding.rank} Rank`,
-    description: `A strong all-round showing among ${overallStanding.outOf} IITs.`,
-    image: "/ClubPages/Yavanika/Picture10.jpg",
+    description: `A significant performance among ${overallStanding.outOf} prestigious institutes.`,
+    image: "/gallery/fest/IMG_20250208_223941.jpg",
     cta: "View Full Standings",
     href: "#all-wins",
   },
   {
-    title: "Classical Solo Singing: Gold Medal",
-    description: "A stellar performance that won over the judges at Cult Meet 6.0.",
-    image: "/ClubPages/Aria/IMG-20250614-WA0115.jpg",
+    title: "Musical Arts Cup: Gold Medal",
+    description: "Aria's stellar performances captivated the judges at Cult Meet 8.0.",
+    image: "/ClubPages/Aria/Aria_1.jpg",
     cta: "Listen to the Band",
     href: "#performance",
   },
   {
-    title: "Charcoal Art: 1st Among 23 IITs",
-    description: "Vincetroke topped the fine arts podium at Cult Meet 7.0.",
-    image: "/ClubPages/Vincetroke/im 1.jpg",
-    cta: "Meet Vincetroke",
-    href: "/club/vincetroke",
+    title: "Online Short Film Making: 6th Place",
+    description: "A highly creative cinematic narrative from Pixxel.",
+    image: "/ClubPages/Pixxel/Pixxel_3.jpg",
+    cta: "Meet Pixxel",
+    href: "/club/pixxel",
   },
 ];
 
@@ -178,7 +178,7 @@ export default function AchievementPage() {
           <div className="mb-8 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <div>
               <h2 className="text-3xl font-bold sm:text-4xl">Every Win, Year by Year</h2>
-              <p className="mt-2 text-zinc-400">Results from the Inter IIT Cultural Meets.</p>
+              <p className="mt-2 text-zinc-400">Results from the Inter IIT Cultural Meets and inter-college fests.</p>
             </div>
             <div className="flex flex-wrap gap-2">
               {(["all", ...years] as const).map((y) => (

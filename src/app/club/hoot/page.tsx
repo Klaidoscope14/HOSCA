@@ -13,7 +13,7 @@ const data: ClubData = {
   "doTitle": "Sharpening Every Voice",
   "doItems": [
     "Debate competitions",
-    "Improv Battles",
+    "Improv battles",
     "Just A Minute (JAM) sessions",
     "Public speaking workshops",
     "Group discussions"
@@ -27,84 +27,81 @@ const data: ClubData = {
     "Asian Parliamentary Debate"
   ],
   "images": [
-    "/ClubPages/HOOT/HOOT1.jpg",
-    "/ClubPages/HOOT/HOOT2.jpg",
-    "/ClubPages/HOOT/HOOT3.jpg",
-    "/ClubPages/HOOT/HOOT4.jpg",
-    "/ClubPages/HOOT/HOOT5.jpg",
-    "/ClubPages/HOOT/HOOT6.jpg",
-    "/ClubPages/HOOT/HOOT7.jpg",
-    "/ClubPages/HOOT/HOOT8.jpg",
-    "/ClubPages/HOOT/HOOT9.jpg",
-    "/ClubPages/HOOT/HOOT10.jpg",
-    "/ClubPages/HOOT/HOOT11.jpg",
-    "/ClubPages/HOOT/HOOT12.jpg",
-    "/ClubPages/HOOT/HOOT13.jpg"
+    "/ClubPages/Hoot/Hoot_1.jpeg",
+    "/ClubPages/Hoot/Hoot_2.jpeg",
+    "/ClubPages/Hoot/Hoot_3.jpeg",
+    "/ClubPages/Hoot/Hoot_4.jpeg",
+    "/ClubPages/Hoot/Hoot_5.jpeg",
+    "/ClubPages/Hoot/Hoot_6.jpeg",
+    "/ClubPages/Hoot/Hoot_7.jpeg",
+    "/ClubPages/Hoot/Hoot_8.jpeg",
+    "/ClubPages/Hoot/Hoot_9.jpeg",
+    "/ClubPages/Hoot/Hoot_10.jpeg"
   ],
   "members": [
     {
       "id": 1,
-      "name": "Aviral Awasthi",
+      "name": "Ankit Basu",
       "position": "Coordinator",
-      "email": "aviral_2301mm29@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/aviral-awasthi-86943528a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/Coordinators/HOOT/Aviral.jpg"
+      "imageUrl": "/Coordinators/HOOT/Ankit_Basu.jpeg",
+      "email": "ankit_2401mc06@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/ankit-basu-off?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
     },
     {
       "id": 2,
-      "name": "Venkatesh Mishra",
+      "name": "Shreyas Das",
       "position": "Coordinator",
-      "email": "venkatesh_2301me66@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/venkatesh-mishra-399317288?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
-      "imageUrl": "/Coordinators/HOOT/Venkatesh.jpg"
+      "imageUrl": "/Coordinators/HOOT/Shreyas_Das.jpg",
+      "email": "shreyas_2401me57@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/shreyas-das-3a979b316?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 3,
-      "name": "Aanushka Saha",
+      "name": "Gaurav Choudhury",
       "position": "Sub-Coordinator",
-      "email": "hoot@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/aanushka-saha-a2b78a322/",
-      "imageUrl": "/SubCords/HOOT/aanushka_hoot.jpg"
+      "imageUrl": "/SubCords/HOOT/Gaurav_Choudhury.jpg",
+      "email": "gaurav_2501cs26@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/gaurav-choudhury-406405377/"
     },
     {
       "id": 4,
-      "name": "Shashwat Tiwari",
+      "name": "Chitra Sandilya",
       "position": "Sub-Coordinator",
-      "email": "hoot@iitp.ac.in",
-      "linkedinUrl": "hhttps://www.linkedin.com/in/shashwat-tiwari-2920852bb?utm_source=share&utm_campaign=share_via&utm_co",
-      "imageUrl": "/SubCords/HOOT/Shashwat.jpg"
+      "imageUrl": "/SubCords/HOOT/Chitra_Sandilya.jpg",
+      "email": "chitra_2501cs15@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/chitra-sandilya-3b8624375"
     },
     {
       "id": 5,
-      "name": "Ankit Basu",
+      "name": "Vaarunya Tomer",
       "position": "Sub-Coordinator",
-      "email": "hoot@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/ankit-basu-32295931a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
-      "imageUrl": "/SubCords/HOOT/AnkitBasu.jpg"
+      "imageUrl": "/SubCords/HOOT/Vaarunya_Tomer.jpg",
+      "email": "vaarunya_2503ME05@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/vaarunya-tomer-794ab9288?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 6,
-      "name": "Shreyas Das",
+      "name": "Aditi Yadav",
       "position": "Sub-Coordinator",
-      "email": "hoot@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/shreyas-das-3a979b316/",
-      "imageUrl": "/SubCords/HOOT/ShreyasDas.jpg"
+      "imageUrl": "/SubCords/HOOT/Aditi_Yadav.jpg",
+      "email": "aditi_2501mc30@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/aditi-yadav-ba8097381?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 7,
-      "name": "Nirmit Chaurasia",
+      "name": "Pratyaksha Prasad",
       "position": "Sub-Coordinator",
-      "email": "hoot@iitp.ac.in",
-      "linkedinUrl": "https://in.linkedin.com/in/nirmit-chaurasia-678781191",
-      "imageUrl": "/SubCords/HOOT/nirmitphoto.png"
+      "imageUrl": "/SubCords/HOOT/Pratyaksha_Prasad.jpg",
+      "email": "pratyaksha_2501ai28@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/pratyaksha-prasad-9a1449316?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 8,
-      "name": "Gopal Ramanathan",
+      "name": "Kirti Chandra",
       "position": "Sub-Coordinator",
-      "email": "hoot@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/gopal-ramanathan-76173b306/",
-      "imageUrl": "/SubCords/HOOT/Gopal.jpg"
+      "imageUrl": "/SubCords/HOOT/Kirti_Chandra.jpeg",
+      "email": "kirti_2501ph35@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/kirti-chandra-12a20a383?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
     }
   ],
   "socials": [

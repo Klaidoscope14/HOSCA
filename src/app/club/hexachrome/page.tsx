@@ -8,7 +8,7 @@ const data: ClubData = {
   "logo": "/ClubLogo/Hexachrome.jpg",
   "aboutTitle": "Minds That Love a Challenge",
   "about": [
-    "The Hexachrome Club aims to provide a platform for students to learn and improve in solving puzzles such as Rubik's Cube, Cryptograms, Crosswords, Scrabble. It fosters a problem-solving mindset and builds a community of puzzle enthusiasts driven by logic, creativity, and speed."
+    "The HexaChrome Club aims to provide a platform for students to learn and improve in solving puzzles such as Rubik's Cube, Cryptograms, Crosswords, Scrabble. It fosters a problem-solving mindset and builds a community of puzzle enthusiasts driven by logic, creativity, and speed."
   ],
   "doTitle": "Twist, Solve, Repeat",
   "doItems": [
@@ -26,84 +26,75 @@ const data: ClubData = {
     "Tambola Night",
     "Cryptogram"
   ],
-  "images": [
-    "/ClubPages/Hexachrome/IMG-20241028-WA0001.jpg",
-    "/ClubPages/Hexachrome/IMG-20241028-WA0002.jpg",
-    "/ClubPages/Hexachrome/IMG-20241028-WA0003.jpg",
-    "/ClubPages/Hexachrome/IMG-20241028-WA0004.jpg",
-    "/ClubPages/Hexachrome/IMG-20241028-WA0005.jpg",
-    "/ClubPages/Hexachrome/IMG-20241028-WA0006.jpg",
-    "/ClubPages/Hexachrome/IMG-20241028-WA0007.jpg",
-    "/ClubPages/Hexachrome/IMG-20241028-WA0008.jpg",
-    "/ClubPages/Hexachrome/IMG-20241028-WA0009.jpg",
-    "/ClubPages/Hexachrome/IMG-20241028-WA0010.jpg",
-    "/ClubPages/Hexachrome/IMG-20241028-WA0011.jpg",
-    "/ClubPages/Hexachrome/IMG-20241019-WA0013.jpg",
-    "/ClubPages/Hexachrome/IMG-20241018-WA0058.jpg",
-    "/ClubPages/Hexachrome/IMG-20241018-WA0060.jpg",
-    "/ClubPages/Hexachrome/IMG-20241018-WA0062.jpg",
-    "/ClubPages/Hexachrome/IMG-20241018-WA0069.jpg",
-    "/ClubPages/Hexachrome/IMG-20241018-WA0071.jpg",
-    "/ClubPages/Hexachrome/IMG-20241018-WA0073.jpg",
-    "/ClubPages/Hexachrome/IMG-20241018-WA0075.jpg",
-    "/ClubPages/Hexachrome/IMG-20241018-WA0077.jpg"
-  ],
+  "images": [],
   "members": [
     {
       "id": 1,
-      "name": "Chahat Mahajan",
+      "name": "K. Anantha Akash",
       "position": "Coordinator",
-      "email": "chahat_2301ai49@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/chahat-mahajan-b80767298/",
-      "imageUrl": "/Coordinators/HexaChrome/Chahat.jpg"
+      "email": "kota_2401ph23@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/akash-kota-a3538a323?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 2,
-      "name": "Keshav Mahansaria",
+      "name": "Lavanya Bhadani",
       "position": "Coordinator",
-      "email": "keshav_2301cs23@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/keshav-mahansaria-66979229a",
-      "imageUrl": "/Coordinators/HexaChrome/Keshav.jpg"
+      "imageUrl": "/Coordinators/HexaChrome/Lavanya_Bhadani.jpg",
+      "email": "lavanya_2401ai31@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/lavanya-bhadani-1834b1313/"
     },
     {
       "id": 3,
-      "name": "Aryan Patil",
-      "position": "Sub-Coordinator",
-      "email": "hexachrome@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/aryan-patil-58393736a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/HexaChrome/AryanPatil.jpeg"
+      "name": "Vaibhav Dalmia",
+      "position": "Coordinator",
+      "imageUrl": "/Coordinators/HexaChrome/Vaibhav_Dalmia.jpg",
+      "email": "vaibhav_2402cs06@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/vaibhav-dalmia-2b1b84325/"
     },
     {
       "id": 4,
-      "name": "Akash Kota",
+      "name": "Pachava Shalini",
       "position": "Sub-Coordinator",
-      "email": "hexachrome@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/akash-kota-a3538a323?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/HexaChrome/Akash.jpg"
+      "imageUrl": "/SubCords/HexaChrome/Pachava_Shalini.jpg",
+      "email": "pachava_2501mm24@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/shalini-pachava-495ba0375"
     },
     {
       "id": 5,
-      "name": "Hrijoy Sikdar",
+      "name": "Thanmayi Potanapalli",
       "position": "Sub-Coordinator",
-      "email": "hexachrome@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/hrijoy-sikdar-780a28311",
-      "imageUrl": "/SubCords/HexaChrome/HrijoySikdar.webp"
+      "imageUrl": "/SubCords/HexaChrome/Thanmayi_Potanapalli.jpg",
+      "email": "potanapalli_2503me08@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/thanmayi-potanapalli-b61005397?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 6,
-      "name": "Lavanya Bhadani",
+      "name": "Shivani Parmar",
       "position": "Sub-Coordinator",
-      "email": "hexachrome@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/lavanya-bhadani-1834b1313?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/HexaChrome/lavanya.jpg"
+      "imageUrl": "/SubCords/HexaChrome/Shivani_Parmar.jpg",
+      "email": "shivani_2501CE50@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/shivani-parmar-809ba237a?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 7,
-      "name": "Vaibhav Dalmia",
+      "name": "Patel Arya Prakashbhai",
       "position": "Sub-Coordinator",
-      "email": "",
-      "linkedinUrl": "http://www.linkedin.com/in/vaibhav-dalmia-2b1b84325",
-      "imageUrl": "/SubCords/HexaChrome/VaibhavDalmia.jpg"
+      "imageUrl": "/SubCords/HexaChrome/Patel_arya_prakashbhai.jpg",
+      "email": "patel_2503me14@iitp.ac.in"
+    },
+    {
+      "id": 8,
+      "name": "Aritro Ghosh",
+      "position": "Sub-Coordinator",
+      "imageUrl": "/SubCords/HexaChrome/ARITRO_GHOSH.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Guda Manaswini",
+      "position": "Sub-Coordinator",
+      "imageUrl": "/SubCords/HexaChrome/Guda_Manaswini.png",
+      "email": "guda_2501ct09@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/manaswini-reddy-guda-5b85a93b2?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     }
   ],
   "socials": [

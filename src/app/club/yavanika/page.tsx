@@ -4,11 +4,11 @@ import { clubThemes } from "../clubThemes";
 const data: ClubData = {
   "name": "Yavanika",
   "kicker": "The Dramatics Society",
-  "tagline": "The Dramatics Society of IIT Patna -Where talent meets passion and stories come alive on stage.",
+  "tagline": "The Dramatics Society of IIT Patna — Where talent meets passion and stories come alive on stage.",
   "logo": "/ClubLogo/yavanika.png",
   "aboutTitle": "Where Every Curtain Rises",
   "about": [
-    "Yavanika is the dramatics society and one of the oldest clubs of IIT Patna. With talent and feeling like of a movie actor, it makes the journey superexcited and memorable. From stage plays to street performances, Yavanika brings stories to life and fuels the dramatic spirit of the campus."
+    "Yavanika is the dramatics society and one of the oldest clubs of IIT Patna. With the talent and feeling of a movie actor, it makes the journey thrilling and memorable. From stage plays to street performances, Yavanika brings stories to life and fuels the dramatic spirit of the campus."
   ],
   "doTitle": "Lights, Script, Action",
   "doItems": [
@@ -27,91 +27,80 @@ const data: ClubData = {
     "Goonj-E-Dastaan"
   ],
   "images": [
-    "/ClubPages/Yavanika/Picture1.jpg",
-    "/ClubPages/Yavanika/Picture3.jpg",
-    "/ClubPages/Yavanika/Picture5.jpg",
-    "/ClubPages/Yavanika/Picture8.jpg",
-    "/ClubPages/Yavanika/Picture10.jpg",
-    "/ClubPages/Yavanika/Picture11.jpg",
-    "/ClubPages/Yavanika/Picture13.png",
-    "/ClubPages/Yavanika/Picture14.png",
-    "/ClubPages/Yavanika/Picture15.png",
-    "/ClubPages/Yavanika/Picture16.jpg",
-    "/ClubPages/Yavanika/Picture17.jpg",
-    "/ClubPages/Yavanika/Picture18.jpg",
-    "/ClubPages/Yavanika/Picture19.jpg",
-    "/ClubPages/Yavanika/Picture20.jpg",
-    "/ClubPages/Yavanika/Picture21.jpg",
-    "/ClubPages/Yavanika/Picture22.jpg",
-    "/ClubPages/Yavanika/WhatsApp Image 2025-06-13 at 21.13.25_a7e3e9e4.jpg",
-    "/ClubPages/Yavanika/WhatsApp Image 2025-06-13 at 21.13.24_f47aabd2.jpg",
-    "/ClubPages/Yavanika/WhatsApp Image 2025-06-13 at 21.13.24_545c13a3.jpg",
-    "/ClubPages/Yavanika/WhatsApp Image 2025-06-13 at 21.13.23_50f5c902.jpg"
+    "/ClubPages/Yavanika/Yavanika_1.jpg",
+    "/ClubPages/Yavanika/Yavanika_2.jpg",
+    "/ClubPages/Yavanika/Yavanika_3.jpg",
+    "/ClubPages/Yavanika/Yavanika_4.jpg",
+    "/ClubPages/Yavanika/Yavanika_5.jpg",
+    "/ClubPages/Yavanika/Yavanika_6.jpg",
+    "/ClubPages/Yavanika/Yavanika_7.jpg",
+    "/ClubPages/Yavanika/Yavanika_8.jpg",
+    "/ClubPages/Yavanika/Yavanika_9.jpg",
+    "/ClubPages/Yavanika/Yavanika_10.jpg"
   ],
   "members": [
     {
       "id": 1,
-      "name": "Viraj Kulkarni",
+      "name": "Vidhi Patel",
       "position": "Coordinator",
-      "email": "viraj_2301mm25@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/viraj-kulkarni-097869312?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
-      "imageUrl": "/Coordinators/Yavanika/Viraj.JPG"
+      "imageUrl": "/Coordinators/Yavanika/Vidhi_Patel.jpg",
+      "email": "patel_2401mc02@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/vidhi-patel-5a1893310?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 2,
-      "name": "Kumari Nisha",
+      "name": "Ayush Kumar Gupta",
       "position": "Coordinator",
-      "email": "kumari_2301ct13@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/kumari-nisha-3209b02a2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/Coordinators/Yavanika/Nisha.jpeg"
+      "imageUrl": "/Coordinators/Yavanika/Ayush_Kumar_Gupta.png",
+      "email": "ayush_2401ce28@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/ayush-gupta-675549320?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 3,
-      "name": "Lalit Sen",
+      "name": "Priyadeep Jaiswal",
       "position": "Coordinator",
-      "email": "lalit_2301ec59@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/Lalit-sen-73a2392a5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
-      "imageUrl": "/Coordinators/Yavanika/Lalit.jpg"
+      "imageUrl": "/Coordinators/Yavanika/Priyadeep_Jaiswal.jpg",
+      "email": "priyadeep_2401ec10@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/priyadeep-jaiswal-39ab001b5/"
     },
     {
       "id": 4,
-      "name": "Yahya Dawoodi",
+      "name": "Shatakshi Singh",
       "position": "Sub-Coordinator",
-      "email": "drama_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/yahya-dawoodi-119dd39239/",
-      "imageUrl": "/SubCords/Yavanika/Yahya.jpg"
+      "imageUrl": "/SubCords/Yavanika/Shatakshi_Singh.jpg",
+      "email": "shatakshi_2502gt04@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/shatakshi-singh-221a09428"
     },
     {
       "id": 5,
-      "name": "Ayush Kumar Gupta",
+      "name": "Ankush Raj",
       "position": "Sub-Coordinator",
-      "email": "drama_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/ayush-gupta-675549320?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Yavanika/Ayush.png"
+      "imageUrl": "/SubCords/Yavanika/Ankush_Raj.webp",
+      "email": "ankush_2501ct04@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/ankush-raj-653a8436a"
     },
     {
       "id": 6,
-      "name": "Priyadeep Jaiswal",
+      "name": "Krishna Chaurasia",
       "position": "Sub-Coordinator",
-      "email": "drama_club@iitp.ac.in",
-      "linkedinUrl": "http://www.linkedin.com/in/priyadeep-jaiswal-39ab001b5",
-      "imageUrl": "/SubCords/Yavanika/Priyadeep.jpg"
+      "imageUrl": "/SubCords/Yavanika/Krishna_Chaurasia.jpg",
+      "email": "krishna_2501ce61@iitp.ac.in"
     },
     {
       "id": 7,
-      "name": "Vishmith Shetty",
+      "name": "Abhishek Bansal",
       "position": "Sub-Coordinator",
-      "email": "drama_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/vishmith-shetty-a16873313/",
-      "imageUrl": "/SubCords/Yavanika/Vishmith.jpg"
+      "imageUrl": "/SubCords/Yavanika/Abhishek_Bansal.jpg",
+      "email": "abhishek_2501cb33@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/abhi280107"
     },
     {
       "id": 8,
-      "name": "Vidhi Patel",
+      "name": "Ojasvee Vatsa",
       "position": "Sub-Coordinator",
-      "email": "drama_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/vidhi-patel-5a1893310?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Yavanika/vidhiPatel.jpg"
+      "imageUrl": "/SubCords/Yavanika/Ojasvee_Vatsa.jpg",
+      "email": "Ojasvee_2501cs51@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/ojasvee-vatsa-a95126382/"
     }
   ],
   "socials": [

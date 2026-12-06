@@ -27,91 +27,81 @@ const data: ClubData = {
     "Rhythm"
   ],
   "images": [
-    "/ClubPages/Exousia/IMG-20250613-WA0026.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0027.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0029.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0030.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0031.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0032.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0033.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0034.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0035.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0036.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0037.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0038.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0039.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0040.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0041.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0042.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0043.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0044.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0045.jpg",
-    "/ClubPages/Exousia/IMG-20250613-WA0046.jpg"
+    "/ClubPages/Exousia/Exousia_5.jpg",
+    "/ClubPages/Exousia/Exousia_6.jpg",
+    "/ClubPages/Exousia/Exousia_7.jpg",
+    "/ClubPages/Exousia/Exousia_8.jpg",
+    "/ClubPages/Exousia/Exousia_9.jpeg"
   ],
   "members": [
     {
       "id": 1,
-      "name": "Vibhuti Gupta",
+      "name": "Surili Pathak",
       "position": "Coordinator",
-      "email": "vibhuti_2301mm18@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/vibhuti-gupta-186776262?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/Coordinators/Exousia/Vibhuti.jpg"
+      "imageUrl": "/Coordinators/Exousia/Surili_Pathak.jpg",
+      "email": "surili_2401mc25@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/surili-pathak-4867bb31a?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 2,
-      "name": "Ghanishth Attrey",
+      "name": "J. Karan",
       "position": "Coordinator",
-      "email": "ghanishth_2301ce12@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/ghanishth-attrey-364930351?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/Coordinators/Exousia/Ghanisth.jpg"
+      "imageUrl": "/Coordinators/Exousia/J.KARAN.jpg",
+      "email": "jarupulavath_2401ee18@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/karan-jarupulavath-6546212a8"
     },
     {
       "id": 3,
-      "name": "Antriksha Aman",
-      "position": "Sub-Coordinator",
-      "email": "danceclub@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/antriksha-aman-320383327?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Exousia/Antariksha.jpg"
+      "name": "G. Gagana Sadrush",
+      "position": "Coordinator",
+      "imageUrl": "/Coordinators/Exousia/G._Gagana_Sadrush.jpg"
     },
     {
       "id": 4,
-      "name": "Karan Jarupala",
+      "name": "Soumya Pathak",
       "position": "Sub-Coordinator",
-      "email": "danceclub@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/karan-jarupulavath-6546212a8?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Exousia/karan.jpg"
+      "imageUrl": "/SubCords/Exousia/Soumya_Pathak.jpg",
+      "email": "soumya_2501ai12@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/soumya-pathak-0b7006257/"
     },
     {
       "id": 5,
-      "name": "Gaganasadrush G",
+      "name": "Kashvi Mehta",
       "position": "Sub-Coordinator",
-      "email": "danceclub@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/gaganasadrush-g-1199b9332?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Exousia/Gagan.jpg"
+      "imageUrl": "/SubCords/Exousia/Kashvi_Mehta.jpg",
+      "email": "kashvi_2501ph32@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/kashvi-mehta-6250853b6"
     },
     {
       "id": 6,
-      "name": "Vennela Jangiti",
+      "name": "Angel Mahi Sharma",
       "position": "Sub-Coordinator",
-      "email": "danceclub@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/vennela-jangiti-492264352?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Exousia/Venella.jpg"
+      "imageUrl": "/SubCords/Exousia/Angel_Mahi_Sharma.jpg",
+      "email": "angel_2501cs59@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/angel-mahi-sharma-2b7b0b411?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 7,
-      "name": "Tanvi Begari",
+      "name": "Srishti Khargonkar",
       "position": "Sub-Coordinator",
-      "email": "danceclub@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/tanvi-begari-30ab1036a/",
-      "imageUrl": "/SubCords/Exousia/TanviBegari.jpg"
+      "imageUrl": "/SubCords/Exousia/Srishti_Khargonkar.jpg",
+      "email": "srishti_2503me13@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/srishti-khargonkar?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 8,
-      "name": "Chathurya",
+      "name": "Hymavathi",
       "position": "Sub-Coordinator",
-      "email": "danceclub@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/chathurya0311",
-      "imageUrl": "/SubCords/Exousia/Chaturya.png"
+      "imageUrl": "/SubCords/Exousia/Hymavathi.webp",
+      "email": "pola_2501cs29@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/hymavathi-pola-4177243ba?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+    },
+    {
+      "id": 9,
+      "name": "Rupansh Dawer",
+      "position": "Sub-Coordinator",
+      "imageUrl": "/SubCords/Exousia/Rupansh_Dawer.jpg",
+      "email": "rupansh_2501ce10@iitp.ac.in"
     }
   ],
   "socials": [

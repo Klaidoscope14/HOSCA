@@ -4,7 +4,7 @@ import { clubThemes } from "../clubThemes";
 const data: ClubData = {
   "name": "Quiz Club",
   "kicker": "The Quizzing Club",
-  "tagline": "One doesn't need to mug up random nerdy facts to attend quizzes, all one needs is a keen eye for the things that surround us",
+  "tagline": "One doesn't need to mug up random nerdy facts to attend quizzes, all one needs is a keen eye for the things that surround us.",
   "logo": "/ClubLogo/quiz.jpg",
   "aboutTitle": "Curiosity, Unleashed",
   "about": [
@@ -27,99 +27,85 @@ const data: ClubData = {
     "Reverb Quizzes(TLC and Bihtawood)"
   ],
   "images": [
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.31.08.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.31.07.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.31.07 (2).jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.31.06.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.31.06 (2).jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.18.07.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.18.06.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.17.19.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.17.18.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.17.17.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.17.16.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.17.15.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.17.14.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.17.13.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.17.12.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.17.11.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.17.10.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.08.13.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.06.01.jpeg",
-    "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.06.00.jpeg"
+    "/ClubPages/QC/QC_2.jpg",
+    "/ClubPages/QC/QC_3.jpg",
+    "/ClubPages/QC/QC_4.jpg",
+    "/ClubPages/QC/QC_5.jpg",
+    "/ClubPages/QC/QC_6.jpg",
+    "/ClubPages/QC/QC_7.jpg",
+    "/ClubPages/QC/QC_8.jpg",
+    "/ClubPages/QC/QC_9.jpg",
+    "/ClubPages/QC/QC_10.jpg"
   ],
   "members": [
     {
       "id": 1,
-      "name": "Shibanshu Soubhagya Das",
+      "name": "Joven Sony",
       "position": "Coordinator",
-      "email": "shibanshu_2302gt08@iitp.ac.in",
-      "linkedinUrl": "https://in.linkedin.com/in/shibanshu-soubhagya-das-46a5342b5",
-      "imageUrl": "/Coordinators/QuizClub/Shibhanshu.png"
+      "imageUrl": "/Coordinators/Quiz_Club/Joven_Sony.jpg",
+      "email": "joven_2401cb41@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/joven-sony"
     },
     {
       "id": 2,
-      "name": "Amal Biju",
+      "name": "Sarthak Poddar",
       "position": "Coordinator",
-      "email": "quizclub@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/amal-biju-5ab486300?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/Coordinators/QuizClub/Amal.jpg"
+      "imageUrl": "/Coordinators/Quiz_Club/Sarthak_Poddar.jpg",
+      "email": "sarthak_2401cs25@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/sarthak-poddar-66038b305/"
     },
     {
       "id": 3,
-      "name": "Ashmit Verma",
-      "position": "Coordinator",
-      "email": "ashmit_2301ph07@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/ashmit-verma-412076299",
-      "imageUrl": "/Coordinators/QuizClub/Ashmit.jpg"
+      "name": "Heet",
+      "position": "Coordinator"
     },
     {
       "id": 4,
-      "name": "Leon Joel Shaji",
+      "name": "Divya Thakur",
       "position": "Sub-Coordinator",
-      "email": "quizclub@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/leon-joel-shaji-723012324?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/QuizClub/leonJoel.jpg"
+      "imageUrl": "/SubCords/Quiz_Club/Divya_Thakur.jpg",
+      "email": "divya_2501mc28@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/divya-thakur-aa7b9a367"
     },
     {
       "id": 5,
-      "name": "Sarthak Poddar",
+      "name": "Pranay Bansal",
       "position": "Sub-Coordinator",
-      "email": "quizclub@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/sarthak-poddar-66038b305?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/QuizClub/SarthakPoddar.jpg"
+      "imageUrl": "/SubCords/Quiz_Club/Pranay_Bansal.jpg",
+      "email": "pranay_2501cs46@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/pranay-bansal-086278367?"
     },
     {
       "id": 6,
-      "name": "Harshit Singh",
+      "name": "Ansh Sharma",
       "position": "Sub-Coordinator",
-      "email": "quizclub@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/harshit-singh-1158b1367/",
-      "imageUrl": "/SubCords/QuizClub/harshit_singh.jpg"
+      "imageUrl": "/SubCords/Quiz_Club/Ansh_Sharma.png",
+      "email": "ansh_2501ai11@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/ansh-sharma-435851400/"
     },
     {
       "id": 7,
-      "name": "Joven Sony",
+      "name": "Mahi Garg",
       "position": "Sub-Coordinator",
-      "email": "quizclub@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/joven-sony-aa0862224?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/QuizClub/Joven.jpg"
+      "imageUrl": "/SubCords/Quiz_Club/Mahi_Garg.jpg",
+      "email": "mahi_2501ee06@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/mahi-garg-976511379"
     },
     {
       "id": 8,
-      "name": "Abhiram Parupudi",
+      "name": "Poojan Dave",
       "position": "Sub-Coordinator",
-      "email": "quizclub@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/abhiram-p-432a43319?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/QuizClub/abhiramParupudi.jpg"
+      "imageUrl": "/SubCords/Quiz_Club/Poojan_Dave.jpeg",
+      "email": "poojan_2503ee02@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/poojan-dave-53456540b"
     },
     {
       "id": 9,
-      "name": "Heet Joshi",
+      "name": "Bhaskar Gangopadhyay",
       "position": "Sub-Coordinator",
-      "email": "quizclub@iitp.ac.in",
-      "linkedinUrl": "#",
-      "imageUrl": "/SubCords/QuizClub/HeetJoshi.jpeg"
+      "imageUrl": "/SubCords/Quiz_Club/Bhaskar_Gangopadhyay.jpg",
+      "email": "bhaskar_2501mm40@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/bhaskar-gangopadhyay-b70a75428?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     }
   ],
   "socials": [

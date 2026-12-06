@@ -4,7 +4,7 @@ import { clubThemes } from "../clubThemes";
 const data: ClubData = {
   "name": "Vincetroke",
   "kicker": "The Fine Arts Club",
-  "tagline": "Let their imagination run wild and provides them with the sight to see things in a different way.",
+  "tagline": "Letting imagination run wild and giving members the sight to see things in a different way.",
   "logo": "/ClubLogo/Vincetroke.jpg",
   "aboutTitle": "A Canvas Without Borders",
   "about": [
@@ -27,79 +27,83 @@ const data: ClubData = {
     "DrawVerse"
   ],
   "images": [
-    "/ClubPages/Vincetroke/im 1.jpg",
-    "/ClubPages/Vincetroke/im 2.jpg",
-    "/ClubPages/Vincetroke/im 3.jpg",
-    "/ClubPages/Vincetroke/im 4.jpg",
-    "/ClubPages/Vincetroke/im 5.jpg",
-    "/ClubPages/Vincetroke/im 6.jpg",
-    "/ClubPages/Vincetroke/im 7.jpg",
-    "/ClubPages/Vincetroke/im 8.jpg"
+    "/ClubPages/Vincetroke/Vincetroke_1.jpg",
+    "/ClubPages/Vincetroke/Vincetroke_2.jpg",
+    "/ClubPages/Vincetroke/Vincetroke_3.jpg",
+    "/ClubPages/Vincetroke/Vincetroke_4.jpg",
+    "/ClubPages/Vincetroke/Vincetroke_5.jpg",
+    "/ClubPages/Vincetroke/Vincetroke_6.jpg",
+    "/ClubPages/Vincetroke/Vincetroke_7.jpg",
+    "/ClubPages/Vincetroke/Vincetroke_8.jpg",
+    "/ClubPages/Vincetroke/Vincetroke_9.jpg"
   ],
   "members": [
     {
       "id": 1,
-      "name": "Chiranjeeb Debata",
+      "name": "Riddhesh Dalal",
       "position": "Coordinator",
-      "email": "chiranjeeb_2303me04@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/chiranjeeb-debata-a1a891295?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/Coordinators/VinceTroke/Chiranjeeb.jpg"
+      "imageUrl": "/Coordinators/VinceTroke/Riddhesh_Dalal.jpg",
+      "email": "riddhesh_2401ct18@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/riddhesh-dalal"
     },
     {
       "id": 2,
-      "name": "Ishika Khanagwal",
+      "name": "Richa Chaudhary",
       "position": "Coordinator",
-      "email": "ishika_2301mc09@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/ishika-khanagwal-362432297?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/Coordinators/VinceTroke/Ishika.jpg"
+      "imageUrl": "/Coordinators/VinceTroke/Richa_Chaudhary.jpg",
+      "email": "richa_2401ce22@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/richa-chaudhary-9a2877349?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 3,
-      "name": "Tanvi Vasoya",
+      "name": "Anand Kumar",
       "position": "Coordinator",
-      "email": "tanvi_2301ce30@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/tanvi-vasoya-32732b298?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/Coordinators/VinceTroke/Tanvi.jpg"
+      "imageUrl": "/Coordinators/VinceTroke/Anand_Kumar.jpg",
+      "email": "anand_2401mm29@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/anand-kumar-563523342?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 4,
-      "name": "Aditi Lohiya",
+      "name": "Rashi Ranjan",
       "position": "Sub-Coordinator",
-      "email": "vincetroke_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/aditi-lohiya-395532321?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Vincetroke/Aditi_Vincetroke.jpg"
+      "imageUrl": "/SubCords/Vincetroke/Rashi_Rajan.jpg",
+      "email": "rashi_2502pc03@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/rashi-ranjan-049501362?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
     },
     {
       "id": 5,
-      "name": "Riddhesh Dalal",
+      "name": "Samarth Kushe",
       "position": "Sub-Coordinator",
-      "email": "vincetroke_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/riddhesh-dalal-704664317?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Vincetroke/Riddhesh.jpg"
+      "imageUrl": "/SubCords/Vincetroke/Samarth_Kushe.jpg",
+      "email": "kushe_2501ee17@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/samarth-kushe-a51054354/"
     },
     {
       "id": 6,
-      "name": "Anand Kumar",
-      "position": "Sub-Coordinator",
-      "email": "vincetroke_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/anand-kumar-563523342?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Vincetroke/Anand.jpg"
+      "name": "Aahan Nayak",
+      "position": "Sub-Coordinator"
     },
     {
       "id": 7,
-      "name": "Aviral Pratap Singh",
+      "name": "Soni Pal",
       "position": "Sub-Coordinator",
-      "email": "vincetroke_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/aviral-pratap-singh-a88977319/",
-      "imageUrl": "/SubCords/Vincetroke/Aviral.jpg"
+      "imageUrl": "/SubCords/Vincetroke/Soni_Pal.jpg",
+      "email": "pal_2501mm31@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/soni-pal-854300420?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 8,
-      "name": "Richa Chaudhary",
+      "name": "Chetla Pawan Kumar",
       "position": "Sub-Coordinator",
-      "email": "vincetroke_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/richa-chaudhary-9a2877349?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Vincetroke/Richa.jpg"
+      "imageUrl": "/SubCords/Vincetroke/Chetla_Pawan_Kumar.jpg",
+      "email": "chetla_2501ce21@iitp.ac.in"
+    },
+    {
+      "id": 9,
+      "name": "Lohitha Kotra",
+      "position": "Sub-Coordinator",
+      "email": "kotra_2052cm06@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/lohitha-kotra-2ba566407?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     }
   ],
   "socials": [

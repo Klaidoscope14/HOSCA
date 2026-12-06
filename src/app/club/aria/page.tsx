@@ -27,85 +27,86 @@ const data: ClubData = {
     "Inter-college Music Competitions"
   ],
   "images": [
-    "/ClubPages/Aria/IMG-20250614-WA0146.jpg",
-    "/ClubPages/Aria/IMG-20250614-WA0142.jpg",
-    "/ClubPages/Aria/IMG-20250614-WA0140.jpg",
-    "/ClubPages/Aria/IMG-20250614-WA0136.jpg",
-    "/ClubPages/Aria/IMG-20250614-WA0134.jpg",
-    "/ClubPages/Aria/IMG-20250614-WA0125.jpg",
-    "/ClubPages/Aria/IMG-20250614-WA0119.jpg",
-    "/ClubPages/Aria/IMG-20250614-WA0115.jpg",
-    "/ClubPages/Aria/IMG-20250614-WA0114.jpg",
-    "/ClubPages/Aria/IMG-20250614-WA0113.jpg",
-    "/ClubPages/Aria/IMG-20250614-WA0109.jpg",
-    "/ClubPages/Aria/IMG-20250614-WA0108.jpg",
-    "/ClubPages/Aria/IMG-20250614-WA0107.jpg",
-    "/ClubPages/Aria/IMG-20250210-WA0018.jpg"
+    "/ClubPages/Aria/Aria_1.jpg",
+    "/ClubPages/Aria/Aria_2.jpg",
+    "/ClubPages/Aria/Aria_3.jpg",
+    "/ClubPages/Aria/Aria_4.jpg",
+    "/ClubPages/Aria/Aria_5.jpg",
+    "/ClubPages/Aria/Aria_6.jpg",
+    "/ClubPages/Aria/Aria_7.jpg",
+    "/ClubPages/Aria/Aria_8.jpg"
   ],
   "members": [
     {
       "id": 1,
-      "name": "Aarsh Sanghavi",
+      "name": "Dhairya Garg",
       "position": "Coordinator",
-      "email": "aarsh_2301cs01@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/aarsh-sanghavi-b61552280/",
-      "imageUrl": "/Coordinators/Aria/aarsh.jpg"
+      "imageUrl": "/Coordinators/Aria/Dhairya_Garg.jpg",
+      "email": "dhairya_2401cb35@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/dhairya-garg-32656024b?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 2,
-      "name": "Rithvik Konidena",
+      "name": "Sankhanil Chakraborty",
       "position": "Coordinator",
-      "email": "rithvik_2302cs09@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/rithvik-konidena-01a637317/",
-      "imageUrl": "/Coordinators/Aria/Rithvik.jpeg"
+      "imageUrl": "/Coordinators/Aria/Sankhanil_Chakraborty.jpg",
+      "email": "sankhanil_2401ai30@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/sankhanil-chakraborty-9377a032a?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 3,
-      "name": "Dhairya Garg",
-      "position": "Sub-Coordinator",
-      "email": "music_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/dhairya-garg-32656024b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Aria/Dhairya.jpg"
+      "name": "Shorya Pratap Singh",
+      "position": "Coordinator",
+      "imageUrl": "/Coordinators/Aria/Shorya_Pratap_Singh.jpg",
+      "email": "shorya_2501cb64@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/shorya-pratap-singh-7b7b3b384/"
     },
     {
       "id": 4,
-      "name": "Sejal Goel",
+      "name": "Anvesh Shekhar",
       "position": "Sub-Coordinator",
-      "email": "music_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/sejal-goel-6ab186314?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Aria/Sejal.jpg"
+      "imageUrl": "/SubCords/Aria/Anvesh_Shekhar.jpg",
+      "email": "anvesh_2501ec06@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/anvesh-shekhar?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 5,
-      "name": "Sankhanil Chakraborty",
+      "name": "Chaitanya Savarn",
       "position": "Sub-Coordinator",
-      "email": "music_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/sankhanil-chakraborty-9377a032a/",
-      "imageUrl": "/SubCords/Aria/Sankhanil.jpg"
+      "imageUrl": "/SubCords/Aria/Chaitanya_Savarn.png",
+      "email": "chaitanya_2501ec11@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/chaitanya-savarn-189669411/"
     },
     {
       "id": 6,
-      "name": "Shorya Pratap Singh",
+      "name": "Manasi S",
       "position": "Sub-Coordinator",
-      "email": "music_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/shorya-pratap-singh-7aa29b320?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Aria/SHORYA.jpg"
+      "imageUrl": "/SubCords/Aria/Manasi_S.jpg",
+      "email": "Manasi_2501me66@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/manasi-shivakumar-493435304?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 7,
-      "name": "Abhinav Datta",
+      "name": "Nilesh Mazumdar",
       "position": "Sub-Coordinator",
-      "email": "music_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/abhinav-datta-54795131a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Aria/AbhinavDatta.jpg"
+      "email": "nilesh_2501ct32@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/nilesh-mazumdar-20484236a/"
     },
     {
       "id": 8,
-      "name": "Joven Sony",
+      "name": "Shiven Dutt Mishra",
       "position": "Sub-Coordinator",
-      "email": "music_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/joven-sony-aa0862224?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Aria/Joven.jpg"
+      "imageUrl": "/SubCords/Aria/Shiven_Dutt_Mishra.jpg",
+      "email": "shiven_2501cs89@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/shiven-dutt-mishra-6613811b4?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+    },
+    {
+      "id": 9,
+      "name": "Snehardra Das",
+      "position": "Sub-Coordinator",
+      "imageUrl": "/SubCords/Aria/Snehardra_Das.jpg",
+      "email": "snehardra_2501ph14@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/snehardra-das-9a3b61244?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     }
   ],
   "socials": [

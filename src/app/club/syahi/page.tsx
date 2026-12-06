@@ -8,7 +8,7 @@ const data: ClubData = {
   "logo": "/ClubLogo/syahi.jpg",
   "aboutTitle": "Ink Meets Soul",
   "about": [
-    "Syahi is the literary club of IIT Patna. Syahi aims to provide a platform to nurture the writing talents of people and help them to grown in their journies.It organizes various on-campus as well as inter-college Compitions for people to connect through their writing talents with a major audience."
+    "Syahi is the literary club of IIT Patna. Syahi aims to provide a platform to nurture the writing talents of people and help them grow in their journeys. It organizes various on-campus as well as inter-college competitions for people to connect through their writing talents with a wider audience."
   ],
   "doTitle": "Craft of the Written Word",
   "doItems": [
@@ -27,79 +27,77 @@ const data: ClubData = {
     "Broken Board"
   ],
   "images": [
-    "/ClubPages/Syahi/Syahi-1.JPG",
-    "/ClubPages/Syahi/Syahi-2.JPG",
-    "/ClubPages/Syahi/Syahi-3.JPG",
-    "/ClubPages/Syahi/Syahi-4.JPG",
-    "/ClubPages/Syahi/Syahi-5.jpg",
-    "/ClubPages/Syahi/Syahi-6.jpg",
-    "/ClubPages/Syahi/Syahi-7.jpg",
-    "/ClubPages/Syahi/Syahi-8.jpg"
+    "/ClubPages/Syahi/Syahi_1.jpg",
+    "/ClubPages/Syahi/Syahi_2.jpg",
+    "/ClubPages/Syahi/Syahi_3.jpg",
+    "/ClubPages/Syahi/Syahi_4.jpg",
+    "/ClubPages/Syahi/Syahi_5.jpg",
+    "/ClubPages/Syahi/Syahi_6.jpg",
+    "/ClubPages/Syahi/Syahi_7.jpg"
   ],
   "members": [
     {
       "id": 1,
-      "name": "Devanshu Kumar",
+      "name": "Tanushkumar Yadav",
       "position": "Coordinator",
-      "email": "devanshu_2301ct22@iitp.ac.in",
-      "linkedinUrl": "https://linkedin.com/in/devanshu-kumar-08139b298",
-      "imageUrl": "/Coordinators/Syahi/DevanshuKumar.jpeg"
+      "imageUrl": "/Coordinators/Syahi/Tanushkumar_Yadav.jpg",
+      "email": "tanushkumar_2401ph25@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/tanushkumar-yadav-9126812b8?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 2,
-      "name": "Kaustuv Anand",
+      "name": "Choudhary Lucky",
       "position": "Coordinator",
-      "email": "kaustuv_2301ce44@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/kaustuv-anand-1981982a6?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/Coordinators/Syahi/Kaustuv.jpg"
+      "imageUrl": "/Coordinators/Syahi/Choudhary_Lucky.jpg",
+      "email": "choudhary_2401mm31@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/choudharyluckyezxs?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 3,
-      "name": "Huzaim Zaoraiz",
+      "name": "Rajnandani Singh",
       "position": "Sub-Coordinator",
-      "email": "literary_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/huzaim-zaoraiz-a03216335?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Syahi/huzaimZaoraiz.JPG"
+      "imageUrl": "/SubCords/Syahi/Rajnandani_Singh.jpg",
+      "email": "rajnandani_2501ce63@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/rajnandani-singh-513b04378?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 4,
-      "name": "Choudhary Lucky",
+      "name": "Shorya Pratap Singh",
       "position": "Sub-Coordinator",
-      "email": "literary_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/choudhary-lucky-139484330?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Syahi/choudharyLucky.jpg"
+      "imageUrl": "/SubCords/Syahi/Shorya_Pratap_Singh.jpg",
+      "email": "shorya_2501cb64@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/shorya-pratap-singh-7b7b3b384/"
     },
     {
       "id": 5,
-      "name": "Tanush Kumar",
+      "name": "Rudransh Mittal",
       "position": "Sub-Coordinator",
-      "email": "literary_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/tanushkumar-yadav-9126812b8?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Syahi/tanush.jpg"
+      "imageUrl": "/SubCords/Syahi/Rudransh_Mittal.webp",
+      "email": "rudransh_2501me10@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/rudransh-mittal-140100394?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 6,
-      "name": "Shatadrumi Dey",
+      "name": "Lohitha Kotra",
       "position": "Sub-Coordinator",
-      "email": "literary_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/shatadrumi-dey-07933031a/",
-      "imageUrl": "/SubCords/Syahi/shatadrumiDey.jpg"
+      "email": "kotra_2052cm06@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/lohitha-kotra-2ba566407?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 7,
-      "name": "Anshika Singh",
+      "name": "Sameer Kumar",
       "position": "Sub-Coordinator",
-      "email": "literary_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/anshika-singh-764830365",
-      "imageUrl": "/SubCords/Syahi/anshikaSingh.jpg"
+      "imageUrl": "/SubCords/Syahi/Sameer_Kumar.jpg",
+      "email": "sameer_2501ec02@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/sameer-kumar-8a815437b/?skipRedirect=true"
     },
     {
       "id": 8,
-      "name": "Anand Kumar",
+      "name": "Sankalp Singh",
       "position": "Sub-Coordinator",
-      "email": "literary_club@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/anand-kumar-563523342?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-      "imageUrl": "/SubCords/Syahi/anand.jpg"
+      "imageUrl": "/SubCords/Syahi/Sankalp_Singh.jpg",
+      "email": "sankalp_2501ec22@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/sankalp-singh-886287326?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     }
   ],
   "socials": [

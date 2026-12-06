@@ -12,10 +12,10 @@ const data: ClubData = {
   ],
   "doTitle": "Ramp, Sketchpad & Beyond",
   "doItems": [
-    "Conduct fashion and makeup workshop",
+    "Fashion and makeup workshops",
     "Rampwalks",
     "Upcycling and thrifting clothes",
-    "Online / Offline photoshoot and modelling workshop",
+    "Online / offline photoshoot and modelling workshops",
     "Performances at college fests"
   ],
   "eventsTitle": "Shows That Stole the Spotlight",
@@ -27,87 +27,80 @@ const data: ClubData = {
     "Verve"
   ],
   "images": [
-    "/ClubPages/Ikkatt/ikkat1.jpg",
-    "/ClubPages/Ikkatt/ikkat2.jpg",
-    "/ClubPages/Ikkatt/ikkat3.jpg",
-    "/ClubPages/Ikkatt/ikkat4.jpg",
-    "/ClubPages/Ikkatt/ikkat5.jpg",
-    "/ClubPages/Ikkatt/ikkat6.jpg",
-    "/ClubPages/Ikkatt/ikkat9.jpg",
-    "/ClubPages/Ikkatt/ikkat8.jpg"
+    "/ClubPages/Ikkatt/Ikkatt_1.jpg",
+    "/ClubPages/Ikkatt/Ikkatt_2.jpg",
+    "/ClubPages/Ikkatt/Ikkatt_3.jpg",
+    "/ClubPages/Ikkatt/Ikkatt_4.jpg",
+    "/ClubPages/Ikkatt/Ikkatt_5.jpg",
+    "/ClubPages/Ikkatt/Ikkatt_6.jpg",
+    "/ClubPages/Ikkatt/Ikkatt_7.jpg",
+    "/ClubPages/Ikkatt/Ikkatt_8.jpg",
+    "/ClubPages/Ikkatt/Ikkatt_9.jpg",
+    "/ClubPages/Ikkatt/Ikkatt_10.jpg"
   ],
   "members": [
     {
       "id": 1,
-      "name": "Meghna Kumari",
+      "name": "Aditi Lohiya",
       "position": "Coordinator",
-      "email": "meghna_2301ce18@iitp.ac.in",
-      "linkedinUrl": "http://linkedin.com/in/meghna-kumari-00a431298",
-      "imageUrl": "/Coordinators/Ikkat/Meghna.jpeg"
+      "imageUrl": "/Coordinators/Ikkatt/Aditi_Lohiya.jpg",
+      "email": "aditi_2401cb04@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/aditi-lohiya"
     },
     {
       "id": 2,
-      "name": "Sanskar",
+      "name": "Prince",
       "position": "Coordinator",
-      "email": "sanskar_2301mm31@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/sanskar-sahu-58a81b289/",
-      "imageUrl": "/Coordinators/Ikkat/sanskar.jpg"
+      "imageUrl": "/Coordinators/Ikkatt/Prince.jpg",
+      "email": "prince_2401ph24@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/prince-narayan-7618b6278?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 3,
-      "name": "Amaan Ali",
-      "position": "Coordinator",
-      "email": "amaan_2302gt06@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/amaan-ali-94830b291/",
-      "imageUrl": "/Coordinators/Ikkat/Amaan.jpeg"
+      "name": "Anshika Sharma",
+      "position": "Sub-Coordinator",
+      "imageUrl": "/SubCords/Ikkatt/Anshika_Sharma.jpg",
+      "email": "anshika_2501mm04@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/anshika-sharma-b183ab318?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 4,
-      "name": "Mohima Baidya",
+      "name": "Eklavya Kumar",
       "position": "Sub-Coordinator",
-      "email": "culturalaffairs@iitp.ac.in",
-      "linkedinUrl": "http://www.linkedin.com/in/mohima-baidya/",
-      "imageUrl": "/SubCords/Ikkat/Mohima.jpg"
+      "email": "eklavya_2502mt10@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/eklavya-kumar-33616441a"
     },
     {
       "id": 5,
-      "name": "Aanushka Saha",
+      "name": "Oshi Malviya",
       "position": "Sub-Coordinator",
-      "email": "culturalaffairs@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/aanushka-saha-a2b78a322/",
-      "imageUrl": "/SubCords/Ikkat/aanushka.jpg"
+      "imageUrl": "/SubCords/Ikkatt/Oshi_Malviya.jpg",
+      "email": "oshi_2501cb20@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/oshi-malviya-47226a3a6?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 6,
-      "name": "Aditi Lohiya",
+      "name": "Kartik Vijaywergiya",
       "position": "Sub-Coordinator",
-      "email": "culturalaffairs@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/aditi-lohiya-395532321/",
-      "imageUrl": "/SubCords/Ikkat/Aditi_ikkat.jpg"
+      "imageUrl": "/SubCords/Ikkatt/Kartik_Vijaywergiya.jpg",
+      "email": "kartik_2501ai31@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/kartikvijaywergiya22?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 7,
-      "name": "Prince",
+      "name": "Sai Subrat Jena",
       "position": "Sub-Coordinator",
-      "email": "culturalaffairs@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/prince-narayan-173b0a36a/",
-      "imageUrl": "/SubCords/Ikkat/prince.jpg"
+      "imageUrl": "/SubCords/Ikkatt/Sai_Subrat_Jena.jpg",
+      "email": "sai_2501cb38@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/sai-subrat-jena-7b160b419?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     },
     {
       "id": 8,
-      "name": "Ankit Basu",
+      "name": "Ragul Raagav",
       "position": "Sub-Coordinator",
-      "email": "culturalaffairs@iitp.ac.in",
-      "linkedinUrl": "https://www.linkedin.com/in/ankit-basu-32295931a/",
-      "imageUrl": "/SubCords/Ikkat/AnkitBasu.jpg"
-    },
-    {
-      "id": 9,
-      "name": "Tanishq Sangwan",
-      "position": "Sub-Coordinator",
-      "email": "culturalaffairs@iitp.ac.in",
-      "linkedinUrl": "www.linkedin.com/in/tanishq-sangwan/",
-      "imageUrl": "/SubCords/Ikkat/Tanishq.jpg"
+      "imageUrl": "/SubCords/Ikkatt/Ragul_Raagav.jpg",
+      "email": "s_2503ph02@iitp.ac.in",
+      "linkedinUrl": "https://www.linkedin.com/in/ragul-raagav-s-782913369?utm_source=share_via&utm_content=profile&utm_medium=member_android"
     }
   ],
   "socials": [

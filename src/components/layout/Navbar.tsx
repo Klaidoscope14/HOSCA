@@ -10,9 +10,9 @@ import FeedbackModal from "./FeedbackModal";
 const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/club", label: "Clubs" },
-  { href: "/events", label: "Events" },
   { href: "/achievement", label: "Achievements" },
   { href: "/gallery", label: "Gallery" },
+  { href: "/events", label: "Events" },
   { href: "/committee/Developers", label: "Committee", match: "/committee" },
 ];
 

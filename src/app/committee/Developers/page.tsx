@@ -47,41 +47,6 @@ const mainDevelopers: Developer[] = [
     imageUrl: "/HoscaaCoords/shaurya.webp",
     linkedinUrl: "https://www.linkedin.com/in/shaurya-aggarwal-iitp/",
   },
-  {
-    id: 4,
-    name: "Aarav Shyam",
-    email: "culturalaffairs@iitp.ac.in",
-    imageUrl: "/HoscaaCoords/Aarav.webp",
-    linkedinUrl: "https://www.linkedin.com/in/aarav-shyam-21aba2285/",
-  },
-  {
-    id: 5,
-    name: "Mihika Saxena",
-    email: "culturalaffairs@iitp.ac.in",
-    imageUrl: "/HoscaaCoords/Mihika.webp",
-    linkedinUrl: "https://www.linkedin.com/in/mihika-saxena-b5bb8a28b/",
-  },
-  {
-    id: 6,
-    name: "Kshitij Vasule",
-    email: "culturalaffairs@iitp.ac.in",
-    imageUrl: "/HoscaaCoords/Kshitij.webp",
-    linkedinUrl: "https://www.linkedin.com/in/kshitij-vasule-36a19a294/",
-  },
-  {
-    id: 7,
-    name: "Abhinandan Pandey",
-    email: "culturalaffairs@iitp.ac.in",
-    imageUrl: "/HoscaaCoords/Abhinandan.webp",
-    linkedinUrl: "https://www.linkedin.com/in/abhinandan-pandey-828775298/",
-  },
-  {
-    id: 8,
-    name: "Chaitanya Kotipalli",
-    email: "culturalaffairs@iitp.ac.in",
-    imageUrl: "/HoscaaCoords/Chaitanya.webp",
-    linkedinUrl: "https://www.linkedin.com/in/chaitanya-kotipalli-6234a6317/",
-  },
 ];
 
 const contributors: Developer[] = [
@@ -231,8 +196,15 @@ export default function DevelopersPage() {
         </section>
 
         <section className="mb-16 mt-8">
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
-            {[...mainDevelopers, ...contributors].map(developer => (
+          {/* Row 1: lead developers (3) */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+            {mainDevelopers.map(developer => (
+              <div key={developer.id}>{renderMemberCard(developer)}</div>
+            ))}
+          </div>
+          {/* Row 2: contributors (4) */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto mt-8">
+            {contributors.map(developer => (
               <div key={developer.id}>{renderMemberCard(developer)}</div>
             ))}
           </div>

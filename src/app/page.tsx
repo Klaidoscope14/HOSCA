@@ -1,17 +1,15 @@
 import HeroSection from "@/components/HeroSection";
-import About from "@/components/About";
-import YoutubeSection from "@/components/YoutubeSection";
 import HomePageLayout from "@/components/HomePageLayout";
+import { AboutHosca, ClubsTeaser, EventsTeaser, InterIITSummary } from "@/components/home/HomeSections";
 
 export default function MainPage() {
   return (
     <HomePageLayout>
       <HeroSection />
-      <About />
-      <YoutubeSection
-        videoId="hRtSw2gYoco"
-        title="IIT Patna Band Performance | Inter IIT Cult Meet 6.0 Kharagpur"
-      />
+      <AboutHosca />
+      <InterIITSummary />
+      <ClubsTeaser />
+      <EventsTeaser />
     </HomePageLayout>
   );
 }

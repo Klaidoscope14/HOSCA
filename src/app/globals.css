@@ -233,9 +233,8 @@ html {
 
 /* Hero HOSCA — fixed soft white glow (no animation) */
 .hero-hosca-glow-static {
-  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.75))
-    drop-shadow(0 0 20px rgba(255, 255, 255, 0.45))
-    drop-shadow(0 0 42px rgba(255, 255, 255, 0.2));
+  filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.35))
+    drop-shadow(0 0 10px rgba(255, 255, 255, 0.15));
 }
 
 /* Club photo reels — seamless loop (duplicated track = 50% shift) */
@@ -342,4 +341,9 @@ main {
       transform: translateX(200px);
     }
   }
+}
+
+/* Editorial display font (Playfair Display, loaded in layout.tsx) */
+.font-display {
+  font-family: var(--font-display), Georgia, "Times New Roman", serif;
 }

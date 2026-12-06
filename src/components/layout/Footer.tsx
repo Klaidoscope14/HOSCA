@@ -10,8 +10,9 @@ const Footer = () => {
   const quickLinks = [
     { name: 'Home', href: '/' },
     { name: 'Clubs', href: '/club' },
-    { name: 'Gallery', href: '/gallery' },
     { name: 'Events', href: '/events' },
+    { name: 'Achievements', href: '/achievement' },
+    { name: 'Gallery', href: '/gallery' },
     { name: 'Gymkhana Committee', href: '/committee/Developers' },
     { name: 'IIT Patna', href: 'https://www.iitp.ac.in/', external: true },
   ];

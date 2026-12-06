@@ -1,123 +1,100 @@
-'use client';
+"use client";
 
-import { useState, useRef, useEffect, Suspense } from 'react';
-import Image from 'next/image';
-import Link from 'next/link';
-import { Particles } from '@/components/magicui/particles';
+import { useEffect, useState } from "react";
+import Image from "next/image";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { Menu, MessageSquareWarning, X } from "lucide-react";
+import FeedbackModal from "./FeedbackModal";
+
+const NAV_LINKS = [
+  { href: "/", label: "Home" },
+  { href: "/club", label: "Clubs" },
+  { href: "/events", label: "Events" },
+  { href: "/achievement", label: "Achievements" },
+  { href: "/gallery", label: "Gallery" },
+  { href: "/committee/Developers", label: "Committee", match: "/committee" },
+];
 
 const Navbar = () => {
-  const [isDropdownOpen, setIsDropdownOpen] = useState(false);
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const dropdownRef = useRef<HTMLLIElement>(null);
+  const pathname = usePathname();
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
 
-  useEffect(() => {
-    const handleClickOutside = (e: MouseEvent) => {
-      if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
-        setIsDropdownOpen(false);
-      }
-    };
-    
-    const handleScroll = () => {
-      if (isDropdownOpen) {
-        setIsDropdownOpen(false);
-      }
-    };
+  useEffect(() => setMobileOpen(false), [pathname]);
 
-    const handleTouchStart = (e: TouchEvent) => {
-      if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
-        setIsDropdownOpen(false);
-      }
-    };
-    
-    document.addEventListener('mousedown', handleClickOutside);
-    document.addEventListener('scroll', handleScroll);
-    document.addEventListener('touchstart', handleTouchStart);
-    
-    return () => {
-      document.removeEventListener('mousedown', handleClickOutside);
-      document.removeEventListener('scroll', handleScroll);
-      document.removeEventListener('touchstart', handleTouchStart);
-    };
-  }, [isDropdownOpen]);
+  const isActive = (href: string, match?: string) =>
+    href === "/" ? pathname === "/" : pathname.startsWith(match ?? href);
 
   return (
-    <nav className="relative sticky top-0 z-50 w-full overflow-hidden border-b border-white/10 bg-[#030508]/80 shadow-[0_4px_30px_-8px_rgba(0,0,0,0.85)] backdrop-blur-md">
-      <Suspense fallback={null}>
-        <Particles
-          className="pointer-events-none absolute inset-0 z-0 opacity-[0.35]"
-          quantity={28}
-          color="#94a3b8"
-          size={0.45}
-          ease={85}
-          staticity={55}
-        />
-      </Suspense>
-      <div className="relative z-10 mx-auto flex max-w-screen-xl flex-wrap items-center justify-between p-4">
-        <Link href="/" className="flex items-center space-x-3 rtl:space-x-reverse">
-          <Image src="/home/hosca.png" width={48} height={48} alt="Logo" className="h-12 w-auto object-contain rounded-full"/>
-          <span className="self-center text-2xl font-semibold whitespace-nowrap text-white">HOSCA</span>
-        </Link>
+    <>
+      <nav className="sticky top-0 z-50 w-full border-b border-white/10 bg-[#030508]/85 backdrop-blur-md">
+        <div className="mx-auto flex max-w-screen-xl items-center justify-between gap-4 px-4 py-3">
+          <Link href="/" className="flex items-center gap-3">
+            <Image src="/home/hosca.png" width={44} height={44} alt="HOSCA logo" className="h-10 w-10 rounded-full object-contain sm:h-11 sm:w-11" />
+            <span className="text-xl font-semibold text-white sm:text-2xl">HOSCA</span>
+          </Link>
 
-        <button
-          type="button"
-          className="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-white rounded-lg md:hidden hover:bg-gray-800/50 transition-all duration-300"
-          aria-label="Toggle navigation menu"
-          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-        >
-          <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 17 14">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M1 1h15M1 7h15M1 13h15" />
-          </svg>
-        </button>
-
-        <div className={`w-full md:block md:w-auto ${isMobileMenuOpen ? '' : 'hidden'}`} id="navbar-dropdown">
-          <ul className="flex flex-col font-medium p-4 md:p-0 mt-4 border border-gray-800 rounded-lg text-white md:flex-row md:space-x-8 md:mt-0 md:border-0 md:bg-transparent"
-              style={{ backgroundColor: isMobileMenuOpen ? '#111827' : 'transparent' }}>
-            
-            <li>
-              <Link href="/" className="block py-2 px-3 text-white rounded md:bg-transparent md:text-white md:p-0 hover:text-blue-400 relative group transition-colors duration-300">
-                Home
-                <span className="absolute inset-x-0 bottom-0 h-0.5 bg-blue-400 transform scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300 md:block hidden"></span>
-              </Link>
-            </li>
-            
-            <li>
-              <Link href="/club" className="block py-2 px-3 text-white rounded hover:bg-gray-800/50 md:hover:bg-transparent md:p-0 hover:text-blue-400 relative group transition-colors duration-300">
-                Clubs
-                <span className="absolute inset-x-0 bottom-0 h-0.5 bg-blue-400 transform scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300 md:block hidden"></span>
-              </Link>
-            </li>
-
-            <li>
-              <Link href="/committee/Developers" className="block py-2 px-3 text-white rounded md:bg-transparent md:text-white md:p-0 hover:text-blue-400 relative group transition-colors duration-300">
-                Committee
-                <span className="absolute inset-x-0 bottom-0 h-0.5 bg-blue-400 transform scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300 md:block hidden"></span>
-              </Link>
-            </li>
-
-            <li>
-              <Link href="/achievement" className="block py-2 px-3 text-white rounded hover:bg-gray-800/50 md:hover:bg-transparent md:p-0 hover:text-blue-400 relative group transition-colors duration-300">
-                Achievements
-                <span className="absolute inset-x-0 bottom-0 h-0.5 bg-blue-400 transform scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300 md:block hidden"></span>
-              </Link>
-            </li>
-
-            <li>
-              <Link href="/gallery" className="block py-2 px-3 text-white rounded hover:bg-gray-800/50 md:hover:bg-transparent md:p-0 hover:text-blue-400 relative group transition-colors duration-300">
-                Gallery
-                <span className="absolute inset-x-0 bottom-0 h-0.5 bg-blue-400 transform scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300 md:block hidden"></span>
-              </Link>
-            </li>
-
-            <li>
-              <Link href="/events" className="block py-2 px-3 text-white rounded hover:bg-gray-800/50 md:hover:bg-transparent md:p-0 hover:text-blue-400 relative group transition-colors duration-300">
-                Events
-                <span className="absolute inset-x-0 bottom-0 h-0.5 bg-blue-400 transform scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-300 md:block hidden"></span>
-              </Link>
-            </li>
+          <ul className="hidden items-center gap-7 lg:flex">
+            {NAV_LINKS.map((l) => (
+              <li key={l.href}>
+                <Link
+                  href={l.href}
+                  className={`relative py-1 text-[0.95rem] font-medium transition-colors after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:bg-orange-500 after:transition-transform ${
+                    isActive(l.href, l.match)
+                      ? "text-white after:scale-x-100"
+                      : "text-zinc-300 after:scale-x-0 hover:text-white hover:after:scale-x-100"
+                  }`}
+                >
+                  {l.label}
+                </Link>
+              </li>
+            ))}
           </ul>
+
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setFeedbackOpen(true)}
+              className="inline-flex items-center gap-2 rounded-full border border-orange-500/50 bg-orange-500/10 px-3 py-2 text-sm font-medium text-orange-300 transition hover:bg-orange-500/20 sm:px-4"
+              aria-label="Report a bug or send feedback"
+            >
+              <MessageSquareWarning className="h-4 w-4" />
+              <span className="hidden sm:inline">Feedback</span>
+            </button>
+            <button
+              type="button"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-white hover:bg-white/10 lg:hidden"
+              aria-label={mobileOpen ? "Close menu" : "Open menu"}
+              aria-expanded={mobileOpen}
+              onClick={() => setMobileOpen((o) => !o)}
+            >
+              {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+            </button>
+          </div>
         </div>
-      </div>
-    </nav>
+
+        {mobileOpen && (
+          <div className="border-t border-white/10 bg-[#070a10] lg:hidden">
+            <ul className="mx-auto flex max-w-screen-xl flex-col px-4 py-3">
+              {NAV_LINKS.map((l) => (
+                <li key={l.href}>
+                  <Link
+                    href={l.href}
+                    className={`block rounded-lg px-3 py-3 text-base font-medium ${
+                      isActive(l.href, l.match) ? "bg-orange-500/15 text-orange-300" : "text-zinc-100 hover:bg-white/5"
+                    }`}
+                  >
+                    {l.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </nav>
+      <FeedbackModal open={feedbackOpen} onClose={() => setFeedbackOpen(false)} />
+    </>
   );
 };
 

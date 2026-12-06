@@ -1,202 +1,194 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { AnimatePresence, motion } from "motion/react";
-import { X } from "lucide-react";
-import { Cover } from "@/components/ui/cover";
-import { StarrySkyBackdrop } from "@/components/StarrySkyBackdrop";
+import { AnimatePresence, motion } from "framer-motion";
+import { ArrowRight, X } from "lucide-react";
+import { FaFacebook, FaInstagram } from "react-icons/fa";
+
+type Category = "Fests & Events" | "Clubs";
 
 type GalleryItem = {
   title: string;
+  subtitle: string;
   src: string;
+  category: Category;
   href?: string;
 };
 
-const featuredMoments: GalleryItem[] = [
-  { title: "Reverberance", src: "/gallery/fest/reverb1.jpg" },
-  { title: "Anwesha Nights", src: "/gallery/fest/IMG_20250208_223941.jpg" },
-  { title: "Festive Energy", src: "/gallery/fest/IMG20250209221311.jpg" },
-  { title: "Campus Celebration", src: "/gallery/fest/DSC_8732.JPG" },
-  { title: "Durga Puja", src: "/gallery/fest/durgapuja7.jpg" },
-  { title: "HOSCA Lights", src: "/gallery/fest/WhatsApp Image 2025-06-17 at 21.42.09_6507d602.jpg" },
+const items: GalleryItem[] = [
+  { title: "HOSCA Celebrations", subtitle: "IIT Patna", src: "/gallery/fest/DSC_8732.JPG", category: "Fests & Events" },
+  { title: "Anwesha Nights", subtitle: "Campus Culture", src: "/gallery/fest/IMG_20250208_223941.jpg", category: "Fests & Events", href: "/events" },
+  { title: "Exousia", subtitle: "Dance Club", src: "/ClubPages/Exousia/IMG-20250613-WA0029.jpg", category: "Clubs", href: "/club/exousia" },
+  { title: "Reverberance", subtitle: "Annual Cultural Fest", src: "/gallery/fest/reverb1.jpg", category: "Fests & Events", href: "/events" },
+  { title: "Yavanika", subtitle: "Dramatics Society", src: "/ClubPages/Yavanika/Picture1.jpg", category: "Clubs", href: "/club/yavanika" },
+  { title: "Aria", subtitle: "Music Society", src: "/ClubPages/Aria/IMG-20250614-WA0108.jpg", category: "Clubs", href: "/club/aria" },
+  { title: "Ikkatt", subtitle: "Fashion Club", src: "/ClubPages/Ikkatt/ikkat2.jpg", category: "Clubs", href: "/club/ikkatt" },
+  { title: "Festive Energy", subtitle: "Fest Nights", src: "/gallery/fest/IMG20250209221311.jpg", category: "Fests & Events" },
+  { title: "Durga Puja", subtitle: "Campus Celebrations", src: "/gallery/fest/durgapuja7.jpg", category: "Fests & Events" },
+  { title: "Pixxel", subtitle: "Photography Club", src: "/ClubPages/Pixxel/1000062866.jpg", category: "Clubs", href: "/club/pixxel" },
+  { title: "Nebula", subtitle: "Campus Events", src: "/events/nebula/_DSC7649.JPG", category: "Fests & Events", href: "/events" },
+  { title: "Epicurean", subtitle: "Culinary Club", src: "/ClubPages/Epicurean/IMG-20250126-WA0042.jpg", category: "Clubs", href: "/club/epicurean" },
+  { title: "HOOT", subtitle: "Oratory Club", src: "/ClubPages/HOOT/HOOT2.jpg", category: "Clubs", href: "/club/hoot" },
+  { title: "HOSCA Lights", subtitle: "Night Shows", src: "/gallery/fest/WhatsApp Image 2025-06-17 at 21.42.09_6507d602.jpg", category: "Fests & Events" },
+  { title: "Quiz Club", subtitle: "Quizzing", src: "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.06.01.jpeg", category: "Clubs", href: "/club/quiz" },
+  { title: "Vincetroke", subtitle: "Fine Arts Club", src: "/ClubPages/Vincetroke/im 2.jpg", category: "Clubs", href: "/club/vincetroke" },
+  { title: "Student Life", subtitle: "Campus Events", src: "/gallery/fest/IMG20250209221411.jpg", category: "Fests & Events" },
+  { title: "Anwesha", subtitle: "Fest Highlights", src: "/events/anwesha/IMG20250208225814.jpg", category: "Fests & Events", href: "/events" },
+  { title: "Hexachrome", subtitle: "Puzzle Club", src: "/ClubPages/Hexachrome/IMG-20241018-WA0060.jpg", category: "Clubs", href: "/club/hexachrome" },
+  { title: "Syahi", subtitle: "Literary Club", src: "/ClubPages/Syahi/Syahi-2.JPG", category: "Clubs", href: "/club/syahi" },
+  { title: "Anime Club", subtitle: "Otaku Central", src: "/ClubPages/Anime-club/1.jpg", category: "Clubs", href: "/club/anime" },
+  { title: "STD", subtitle: "Stand-up Club", src: "/ClubPages/STD/IMG-20250614-WA0006.jpg", category: "Clubs", href: "/club/std" },
+  { title: "Fest Crowd", subtitle: "Campus Culture", src: "/gallery/fest/image26.jpg", category: "Fests & Events" },
+  { title: "Nebula Nights", subtitle: "Campus Events", src: "/events/nebula/_DSC7782.JPG", category: "Fests & Events", href: "/events" },
 ];
 
-const clubHighlights: GalleryItem[] = [
-  { title: "Yavanika", src: "/ClubPages/Yavanika/Picture1.jpg", href: "/club/yavanika" },
-  { title: "Exousia", src: "/ClubPages/Exousia/IMG-20250613-WA0029.jpg", href: "/club/exousia" },
-  { title: "Aria", src: "/ClubPages/Aria/IMG-20250614-WA0108.jpg", href: "/club/aria" },
-  { title: "Pixxel", src: "/ClubPages/Pixxel/1000062866.jpg", href: "/club/pixxel" },
-  { title: "HOOT", src: "/ClubPages/HOOT/HOOT2.jpg", href: "/club/hoot" },
-  { title: "Quiz Club", src: "/ClubPages/QC/WhatsApp Image 2025-06-14 at 16.06.01.jpeg", href: "/club/quiz" },
-  { title: "Epicurean", src: "/ClubPages/Epicurean/IMG-20250126-WA0042.jpg", href: "/club/epicurean" },
-  { title: "Vincetroke", src: "/ClubPages/Vincetroke/im 2.jpg", href: "/club/vincetroke" },
-  { title: "Ikkatt", src: "/ClubPages/Ikkatt/ikkat2.jpg", href: "/club/ikkatt" },
-];
+// Bento rhythm (desktop, 3 columns): [1,2] · [2,1] · [1,1,1] — repeats every 7 tiles
+const SPAN_PATTERN = ["", "md:col-span-2", "md:col-span-2", "", "", "", ""];
+
+const FILTERS: ("All" | Category)[] = ["All", "Fests & Events", "Clubs"];
 
 export default function GalleryPage() {
-  const [selectedImage, setSelectedImage] = useState<GalleryItem | null>(null);
+  const [filter, setFilter] = useState<(typeof FILTERS)[number]>("All");
+  const [selected, setSelected] = useState<GalleryItem | null>(null);
+
+  const visible = useMemo(() => (filter === "All" ? items : items.filter((i) => i.category === filter)), [filter]);
 
   useEffect(() => {
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
-        setSelectedImage(null);
-      }
-    };
-
-    document.addEventListener("keydown", onKeyDown);
-    document.body.style.overflow = selectedImage ? "hidden" : "auto";
-
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setSelected(null);
+    document.addEventListener("keydown", onKey);
+    document.body.style.overflow = selected ? "hidden" : "";
     return () => {
-      document.removeEventListener("keydown", onKeyDown);
-      document.body.style.overflow = "auto";
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
     };
-  }, [selectedImage]);
+  }, [selected]);
 
   return (
-    <div className="relative min-h-screen overflow-hidden bg-[#02040a] text-white">
-      <StarrySkyBackdrop particleQuantity={72} />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(236,72,153,0.12),transparent_24%),radial-gradient(circle_at_25%_30%,rgba(250,204,21,0.10),transparent_22%),radial-gradient(circle_at_90%_100%,rgba(59,130,246,0.12),transparent_28%)]" />
-
-      <div className="relative z-10 mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-        <div className="mx-auto mb-14 max-w-3xl text-center">
-          <p className="mb-4 text-sm uppercase tracking-[0.38em] text-slate-400">
-            Visual Archive
-          </p>
-          <h1 className="text-4xl font-semibold tracking-tight md:text-5xl">
-            <Cover>Gallery</Cover>
-          </h1>
-          <p className="mt-6 text-base leading-7 text-slate-300 md:text-lg">
-            A richer and more cinematic gallery, now expanded with standout moments
-            from individual clubs alongside your existing festival collection.
-          </p>
+    <div className="min-h-screen bg-black text-white">
+      <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 md:py-14">
+        {/* header */}
+        <div className="mb-10 flex flex-col gap-6 md:mb-12">
+          <div className="flex items-center gap-4 text-zinc-400">
+            <a href="https://www.instagram.com/iitpatna_hosca/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="hover:text-white">
+              <FaInstagram className="h-5 w-5" />
+            </a>
+            <a href="https://www.facebook.com/hosca.iitp" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="hover:text-white">
+              <FaFacebook className="h-5 w-5" />
+            </a>
+          </div>
+          <div className="text-center">
+            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.35em] text-zinc-400">Explore HOSCA</p>
+            <h1 className="text-5xl font-extrabold uppercase tracking-wide sm:text-6xl">Gallery</h1>
+            <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
+              A richer and more cinematic gallery, now expanded with standout moments from individual clubs alongside our
+              festival collection.
+            </p>
+          </div>
+          <div className="flex flex-wrap justify-center gap-2">
+            {FILTERS.map((f) => (
+              <button
+                key={f}
+                type="button"
+                onClick={() => setFilter(f)}
+                aria-pressed={filter === f}
+                className={`rounded-full border px-4 py-2 text-sm font-medium transition ${
+                  filter === f ? "border-white bg-white text-black" : "border-white/20 bg-white/5 text-zinc-200 hover:bg-white/10"
+                }`}
+              >
+                {f}
+              </button>
+            ))}
+          </div>
         </div>
 
-        <section className="mb-16">
-          <div className="mb-6 flex items-end justify-between gap-4">
-            <div>
-              <h2 className="text-2xl font-semibold text-white md:text-3xl">Featured Moments</h2>
-              <p className="mt-2 text-slate-400">Hero shots from HOSCA celebrations and campus culture.</p>
-            </div>
-          </div>
-          <div className="grid auto-rows-[230px] grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-4">
-            {featuredMoments.map((item, index) => (
-              <button
-                key={item.title}
-                type="button"
-                onClick={() => setSelectedImage(item)}
-                className={`group relative overflow-hidden rounded-[2rem] border border-white/10 bg-white/5 text-left shadow-[0_18px_60px_-28px_rgba(0,0,0,0.82)] ${index === 0 ? "md:col-span-2 md:row-span-2" : ""}`}
-              >
-                <Image
-                  src={item.src}
-                  alt={item.title}
-                  fill
-                  sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 25vw"
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent" />
-                <div className="absolute inset-x-0 bottom-0 p-5">
-                  <h3 className="text-xl font-semibold text-white">{item.title}</h3>
-                </div>
-              </button>
-            ))}
-          </div>
-        </section>
-
-        <section>
-          <div className="mb-6 flex items-end justify-between gap-4">
-            <div>
-              <h2 className="text-2xl font-semibold text-white md:text-3xl">Club Highlights</h2>
-              <p className="mt-2 text-slate-400">Selected frames from club galleries to make the page feel fuller and sharper.</p>
-            </div>
-            <Link
-              href="/club"
-              className="hidden rounded-full border border-white/12 bg-white/6 px-5 py-2 text-sm font-medium text-white transition-all duration-300 hover:border-white/25 hover:bg-white/10 md:inline-flex"
+        {/* bento grid */}
+        <div className="grid auto-rows-[240px] grid-cols-1 gap-4 sm:auto-rows-[260px] md:grid-cols-3">
+          {visible.map((item, i) => (
+            <motion.article
+              key={item.src}
+              layout
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-40px" }}
+              transition={{ duration: 0.45 }}
+              className={`group relative overflow-hidden rounded-lg bg-zinc-900 ${SPAN_PATTERN[i % SPAN_PATTERN.length]}`}
             >
-              Explore Clubs
-            </Link>
-          </div>
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {clubHighlights.map((item) => (
+              <Image
+                src={item.src}
+                alt={item.title}
+                fill
+                quality={85}
+                sizes={SPAN_PATTERN[i % SPAN_PATTERN.length] ? "(max-width: 768px) 100vw, 66vw" : "(max-width: 768px) 100vw, 33vw"}
+                className="object-cover transition-transform duration-700 group-hover:scale-105"
+              />
+              {/* top + bottom scrims keep the white text readable on any photo */}
+              <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/10 to-black/70" />
+              <div className="absolute left-5 top-4 right-5">
+                <h2 className="text-xl font-bold leading-tight text-white drop-shadow sm:text-2xl">{item.title}</h2>
+                <p className="mt-0.5 text-sm text-zinc-200">{item.subtitle}</p>
+              </div>
               <button
-                key={item.title}
                 type="button"
-                onClick={() => setSelectedImage(item)}
-                className="group relative block overflow-hidden rounded-[2rem] border border-white/10 bg-white/5 text-left"
+                onClick={() => setSelected(item)}
+                className="absolute bottom-4 left-5 inline-flex items-center gap-2 bg-black/80 px-4 py-2 text-[0.7rem] font-semibold uppercase tracking-[0.2em] text-white transition hover:bg-white hover:text-black"
               >
-                <div className="relative h-[300px]">
-                  <Image
-                    src={item.src}
-                    alt={item.title}
-                    fill
-                    sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />
-                  <div className="absolute inset-x-0 bottom-0 flex items-end justify-between p-5">
-                    <div>
-                      <p className="text-xs uppercase tracking-[0.3em] text-slate-300">Club Spotlight</p>
-                      <h3 className="mt-2 text-2xl font-semibold text-white">{item.title}</h3>
-                    </div>
-                    <span className="rounded-full border border-white/15 bg-white/10 px-3 py-1 text-sm text-white opacity-0 transition-all duration-300 group-hover:opacity-100">
-                      Enlarge
-                    </span>
-                  </div>
-                </div>
+                Read more <ArrowRight className="h-3.5 w-3.5" />
               </button>
-            ))}
-          </div>
-        </section>
+            </motion.article>
+          ))}
+        </div>
       </div>
 
+      {/* lightbox */}
       <AnimatePresence>
-        {selectedImage && (
+        {selected && (
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/85 p-4 backdrop-blur-md"
-            onClick={() => setSelectedImage(null)}
+            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 p-3 backdrop-blur-md sm:p-6"
+            onClick={() => setSelected(null)}
           >
             <motion.div
               initial={{ scale: 0.96, y: 16 }}
               animate={{ scale: 1, y: 0 }}
               exit={{ scale: 0.96, y: 16 }}
               transition={{ duration: 0.2 }}
-              className="relative w-full max-w-6xl overflow-hidden rounded-[2rem] border border-white/10 bg-[#050913]"
-              onClick={(event) => event.stopPropagation()}
+              className="relative flex max-h-full w-full max-w-5xl flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#0b0b0d]"
+              onClick={(e) => e.stopPropagation()}
             >
               <button
                 type="button"
-                onClick={() => setSelectedImage(null)}
-                className="absolute right-4 top-4 z-10 flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-black/35 text-white transition-colors duration-300 hover:bg-white/10"
+                onClick={() => setSelected(null)}
                 aria-label="Close image"
+                className="absolute right-3 top-3 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-white hover:bg-white/20"
               >
                 <X className="h-5 w-5" />
               </button>
-
-              <div className="relative aspect-[16/10] w-full">
+              <div className="relative min-h-0 flex-1">
                 <Image
-                  src={selectedImage.src}
-                  alt={selectedImage.title}
-                  fill
+                  src={selected.src}
+                  alt={selected.title}
+                  width={1800}
+                  height={1200}
+                  quality={90}
                   sizes="100vw"
-                  className="object-contain"
+                  className="mx-auto h-auto max-h-[72vh] w-auto max-w-full object-contain"
                 />
               </div>
-
-              <div className="flex flex-col gap-4 border-t border-white/10 px-6 py-5 md:flex-row md:items-center md:justify-between">
+              <div className="flex flex-col gap-3 border-t border-white/10 px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
                 <div>
-                  <p className="text-xs uppercase tracking-[0.3em] text-slate-400">Gallery Preview</p>
-                  <h3 className="mt-2 text-2xl font-semibold text-white">{selectedImage.title}</h3>
+                  <p className="text-xs uppercase tracking-[0.25em] text-zinc-400">{selected.subtitle}</p>
+                  <h3 className="mt-1 text-2xl font-semibold text-white">{selected.title}</h3>
                 </div>
-                {selectedImage.href && (
+                {selected.href && (
                   <Link
-                    href={selectedImage.href}
-                    className="inline-flex items-center justify-center rounded-full border border-white/12 bg-white/6 px-5 py-2 text-sm font-medium text-white transition-all duration-300 hover:border-white/25 hover:bg-white/10"
+                    href={selected.href}
+                    className="inline-flex w-fit items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-black hover:bg-zinc-200"
                   >
-                    Visit Club Page
+                    {selected.category === "Clubs" ? "Visit Club Page" : "See Events"} <ArrowRight className="h-4 w-4" />
                   </Link>
                 )}
               </div>

@@ -22,7 +22,7 @@ export default function HeroSection() {
   }, []);
 
   return (
-    <section className="relative w-full min-h-screen overflow-hidden text-white">
+    <section className="relative w-full min-h-[calc(100svh-4rem)] overflow-hidden text-white">
       <div
         className="pointer-events-none absolute inset-0 z-[5] opacity-[0.42]"
         aria-hidden
@@ -30,7 +30,7 @@ export default function HeroSection() {
         <div className="h-full w-full bg-gradient-to-r from-sky-500/10 via-white/5 to-indigo-500/10 blur-3xl" />
       </div>
 
-      <div className="relative z-20 flex min-h-screen flex-col items-center justify-center space-y-8 px-4 py-24">
+      <div className="relative z-20 flex min-h-[calc(100svh-4rem)] flex-col items-center justify-center space-y-8 px-4 py-16 sm:py-24">
         <div className="flex w-full max-w-[90vw] items-center justify-center">
           {showEnhancements && (
             <div className="hero-hosca-glow-static w-full">
@@ -40,7 +40,7 @@ export default function HeroSection() {
                   src="/video/huscabg-vid.mp4"
                   fontSize="clamp(30px, 25vw, 350px)"
                   style={{
-                    WebkitTextStroke: "1px rgba(255,255,255,0.85)",
+                    WebkitTextStroke: "1px rgba(255,255,255,0.55)",
                   }}
                 >
                   HOSCA
@@ -64,38 +64,22 @@ export default function HeroSection() {
         </div>
 
         <motion.div
-          className="flex flex-col justify-center gap-4 sm:flex-row sm:flex-wrap"
+          className="flex w-full max-w-sm flex-col justify-center gap-3 sm:max-w-none sm:flex-row"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6, ease: "easeOut" }}
         >
           <Link
-            href="/events"
-            className="group relative overflow-hidden rounded-full bg-gradient-to-r from-red-600 to-red-800 px-8 py-4 text-lg font-medium text-white shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+            href="#inter-iit"
+            className="rounded-full bg-gradient-to-r from-orange-500 to-red-600 px-7 py-3.5 text-center text-base font-semibold text-white shadow-lg transition hover:-translate-y-0.5 hover:shadow-xl sm:text-lg"
           >
-            <span className="relative z-10">View Events</span>
-            <div className="absolute inset-0 bg-gradient-to-r from-red-700 to-red-900 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+            Our Inter-IIT Story
           </Link>
           <Link
-            href="/club"
-            className="group relative overflow-hidden rounded-full border-2 border-white/25 bg-white/5 px-8 py-4 text-lg font-medium text-white shadow-lg backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-white/40 hover:shadow-xl"
+            href="#about-hosca"
+            className="rounded-full border border-white/30 bg-white/5 px-7 py-3.5 text-center text-base font-semibold text-white backdrop-blur-sm transition hover:-translate-y-0.5 hover:border-white/50 sm:text-lg"
           >
-            <span className="relative z-10">Learn More</span>
-            <div className="absolute inset-0 bg-gradient-to-r from-white/15 to-white/5 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-          </Link>
-          <Link
-            href="/gallery"
-            className="group relative overflow-hidden rounded-full border border-sky-300/25 bg-sky-400/10 px-8 py-4 text-lg font-medium text-white shadow-lg backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-sky-300/50 hover:shadow-xl"
-          >
-            <span className="relative z-10">View Gallery</span>
-            <div className="absolute inset-0 bg-gradient-to-r from-sky-400/20 to-cyan-300/10 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-          </Link>
-          <Link
-            href="/achievement"
-            className="group relative overflow-hidden rounded-full border border-amber-300/25 bg-amber-400/10 px-8 py-4 text-lg font-medium text-white shadow-lg backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-amber-300/50 hover:shadow-xl"
-          >
-            <span className="relative z-10">Achievements</span>
-            <div className="absolute inset-0 bg-gradient-to-r from-amber-300/20 to-orange-300/10 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+            Discover HOSCA
           </Link>
         </motion.div>
       </div>
